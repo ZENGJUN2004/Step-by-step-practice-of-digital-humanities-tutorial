@@ -1,0 +1,31 @@
+﻿id,name,type,label,degree
+1,克尔凯郭尔,person,Kierkegaard,6
+2,尼采,person,Nietzsche,8
+3,胡塞尔,person,Husserl,3
+4,海德格尔,person,Heidegger,15
+5,萨特,person,Sartre,19
+6,加缪,person,Camus,6
+7,雅斯贝尔斯,person,Jaspers,3
+8,马塞尔,person,Marcel,2
+9,柏格森,person,Bergson,3
+10,维特根斯坦,person,Wittgenstein,2
+11,此在,concept,Dasein,1
+12,向死而生,concept,Being-toward-death,2
+13,本真性,concept,Authenticity,2
+14,焦虑,concept,Anxiety,2
+15,荒谬,concept,The Absurd,3
+16,自由,concept,Freedom,3
+17,选择,concept,Choice,2
+18,责任,concept,Responsibility,2
+19,他者,concept,The Other,2
+20,存在先于本质,concept,Existence precedes essence,2
+21,被抛,concept,Thrownness,1
+22,沉沦,concept,Fallenness,1
+23,决断,concept,Resoluteness,1
+24,上帝之死,concept,Death of God,2
+25,超人,concept,Übermensch,1
+26,永恒轮回,concept,Eternal Recurrence,1
+27,生命冲动,concept,Élan vital,1
+28,生存危机,concept,Existential crisis,1
+29,界限情境,concept,Boundary situation,2
+30,实存,concept,Existence,1

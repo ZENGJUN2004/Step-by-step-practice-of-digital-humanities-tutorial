@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>存在主义哲学概念知识图谱 · 练习 6-A</title>
+<script src="https://d3js.org/d3.v7.min.js"></script>
+<style>
+  html, body { height: 100%; margin: 0; padding: 0; overflow: hidden;
+    font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+    background: radial-gradient(ellipse at center, #1a2235 0%, #0d1017 100%); }
+  svg { display: block; }
+  .panel {
+    position: absolute; top: 12px; left: 12px; z-index: 10;
+    background: rgba(15,20,32,0.92); color: #e8ecf4; padding: 14px 18px;
+    border-radius: 10px; max-width: 360px; box-shadow: 0 4px 16px rgba(0,0,0,0.4);
+    border: 1px solid rgba(255,255,255,0.08);
+  }
+  .panel h1 { margin: 0 0 6px; font-size: 17px; color: #7fd4ff; }
+  .panel p { margin: 5px 0; font-size: 13px; color: #b8c2d0; line-height: 1.5; }
+  .legend {
+    position: absolute; bottom: 12px; left: 12px; z-index: 10;
+    background: rgba(15,20,32,0.92); color: #b8c2d0; padding: 12px 16px;
+    border-radius: 10px; font-size: 12px;
+    border: 1px solid rgba(255,255,255,0.08);
+  }
+  .legend div { display: flex; align-items: center; gap: 8px; margin: 4px 0; }
+  .dot { width: 12px; height: 12px; border-radius: 50%; }
+  .sq { width: 12px; height: 12px; }
+  .line { width: 18px; height: 3px; border-radius: 2px; }
+  .controls {
+    position: absolute; top: 12px; right: 12px; z-index: 10;
+    display: flex; gap: 8px;
+  }
+  .controls button {
+    background: rgba(15,20,32,0.92); color: #b8c2d0; border: 1px solid rgba(255,255,255,0.1);
+    padding: 8px 14px; border-radius: 8px; cursor: pointer; font-size: 13px;
+  }
+  .controls button:hover { background: rgba(40,50,70,0.95); color: #fff; }
+  #tooltip {
+    position: absolute; pointer-events: none; opacity: 0; z-index: 20;
+    background: rgba(20,26,40,0.96); color: #e8ecf4; padding: 10px 14px;
+    border-radius: 8px; font-size: 13px; max-width: 260px;
+    border: 1px solid rgba(127,212,255,0.3); transition: opacity 0.15s;
+  }
+  .hint { font-size: 11px; color: #6c7a8c; }
+</style>
+</head>
+<body>
+<div class="panel">
+  <h1>存在主义哲学概念知识图谱</h1>
+  <p><b>30</b> 个节点（人物 + 概念） · <b>50</b> 条关系边</p>
+  <p>节点：<span style="color:#7fd4ff">圆形=人物</span> · <span style="color:#ffd07f">方形=概念</span></p>
+  <p>边：<span style="color:#4ecdc4">影响</span> / <span style="color:#e74c3c">反对</span> / <span style="color:#9b8cff">继承</span></p>
+  <p class="hint">拖拽节点 · 滚轮缩放 · 悬停高亮邻居 · 点空白复位</p>
+</div>
+<div class="controls">
+  <button id="btn-reset">复位视图</button>
+</div>
+<div id="tooltip"></div>
+<svg id="graph"></svg>
+<div class="legend">
+  <div><span class="dot" style="background:#7fd4ff"></span> 人物（10）</div>
+  <div><span class="sq" style="background:#ffd07f;border-radius:2px"></span> 概念（20）</div>
+  <div style="margin-top:6px;border-top:1px solid rgba(255,255,255,0.1);padding-top:6px;">
+    <div><span class="line" style="background:#4ecdc4"></span> influenced（影响）</div>
+    <div><span class="line" style="background:#e74c3c"></span> opposed（反对）</div>
+    <div><span class="line" style="background:#9b8cff"></span> inherited（继承）</div>
+  </div>
+</div>
+
+<script>
+// ---- 数据（内嵌自 data/concepts.json，可直接编辑；也可改为从外部文件加载） ----
+var DATA = {
+  "title": "存在主义哲学概念知识图谱",
+  "nodes": [
+    {"id":1,"name":"克尔凯郭尔","type":"person","label":"Kierkegaard","era":"1813-1855"},
+    {"id":2,"name":"尼采","type":"person","label":"Nietzsche","era":"1844-1900"},
+    {"id":3,"name":"胡塞尔","type":"person","label":"Husserl","era":"1859-1938"},
+    {"id":4,"name":"海德格尔","type":"person","label":"Heidegger","era":"1889-1976"},
+    {"id":5,"name":"萨特","type":"person","label":"Sartre","era":"1905-1980"},
+    {"id":6,"name":"加缪","type":"person","label":"Camus","era":"1913-1960"},
+    {"id":7,"name":"雅斯贝尔斯","type":"person","label":"Jaspers","era":"1883-1969"},
+    {"id":8,"name":"马塞尔","type":"person","label":"Marcel","era":"1889-1973"},
+    {"id":9,"name":"柏格森","type":"person","label":"Bergson","era":"1859-1941"},
+    {"id":10,"name":"维特根斯坦","type":"person","label":"Wittgenstein","era":"1889-1951"},
+    {"id":11,"name":"此在","type":"concept","label":"Dasein"},
+    {"id":12,"name":"向死而生","type":"concept","label":"Being-toward-death"},
+    {"id":13,"name":"本真性","type":"concept","label":"Authenticity"},
+    {"id":14,"name":"焦虑","type":"concept","label":"Anxiety"},
+    {"id":15,"name":"荒谬","type":"concept","label":"The Absurd"},
+    {"id":16,"name":"自由","type":"concept","label":"Freedom"},
+    {"id":17,"name":"选择","type":"concept","label":"Choice"},
+    {"id":18,"name":"责任","type":"concept","label":"Responsibility"},
+    {"id":19,"name":"他者","type":"concept","label":"The Other"},
+    {"id":20,"name":"存在先于本质","type":"concept","label":"Existence precedes essence"},
+    {"id":21,"name":"被抛","type":"concept","label":"Thrownness"},
+    {"id":22,"name":"沉沦","type":"concept","label":"Fallenness"},
+    {"id":23,"name":"决断","type":"concept","label":"Resoluteness"},
+    {"id":24,"name":"上帝之死","type":"concept","label":"Death of God"},
+    {"id":25,"name":"超人","type":"concept","label":"Übermensch"},
+    {"id":26,"name":"永恒轮回","type":"concept","label":"Eternal Recurrence"},
+    {"id":27,"name":"生命冲动","type":"concept","label":"Élan vital"},
+    {"id":28,"name":"生存危机","type":"concept","label":"Existential crisis"},
+    {"id":29,"name":"界限情境","type":"concept","label":"Boundary situation"},
+    {"id":30,"name":"实存","type":"concept","label":"Existence"}
+  ],
+  "edges": [
+    {"source":1,"target":4,"type":"influenced","note":"个体生存焦虑启发海德格尔"},
+    {"source":1,"target":5,"type":"influenced","note":"单个人概念影响萨特"},
+    {"source":1,"target":8,"type":"influenced","note":"马塞尔的实存哲学直接对话克尔凯郭尔"},
+    {"source":2,"target":4,"type":"influenced","note":"意志与权力视角影响早期海德格尔"},
+    {"source":2,"target":5,"type":"influenced","note":"自由与自我立法"},
+    {"source":2,"target":6,"type":"influenced","note":"西西弗寓言呼应尼采式反抗"},
+    {"source":3,"target":4,"type":"inherited","note":"海德格尔师从胡塞尔，继承现象学方法"},
+    {"source":3,"target":10,"type":"influenced","note":"胡塞尔现象学影响维特根斯坦早期"},
+    {"source":4,"target":5,"type":"inherited","note":"萨特在康德与海德格尔之间抉择，继承存在主义"},
+    {"source":4,"target":7,"type":"influenced","note":"海德格尔的生存论影响雅斯贝尔斯"},
+    {"source":5,"target":6,"type":"influenced","note":"萨特式存在主义是加缪对话对象"},
+    {"source":4,"target":11,"type":"influenced","note":"此在概念由海德格尔提出"},
+    {"source":5,"target":16,"type":"influenced","note":"人是被判定为自由的"},
+    {"source":5,"target":20,"type":"influenced","note":"存在先于本质是萨特核心命题"},
+    {"source":5,"target":18,"type":"influenced","note":"自由带来绝对责任"},
+    {"source":6,"target":15,"type":"influenced","note":"加缪《西西弗神话》定义荒谬"},
+    {"source":7,"target":29,"type":"influenced","note":"界限情境概念由雅斯贝尔斯提出"},
+    {"source":8,"target":30,"type":"influenced","note":"马塞尔的实存概念"},
+    {"source":9,"target":27,"type":"influenced","note":"柏格森的绵延与生命冲动"},
+    {"source":9,"target":4,"type":"influenced","note":"时间性问题影响海德格尔"},
+    {"source":2,"target":24,"type":"influenced","note":"上帝之死命题由尼采提出"},
+    {"source":2,"target":25,"type":"influenced","note":"超人理想"},
+    {"source":2,"target":26,"type":"influenced","note":"永恒轮回思想实验"},
+    {"source":4,"target":12,"type":"influenced","note":"向死而生由海德格尔提出"},
+    {"source":4,"target":13,"type":"influenced","note":"本真生存"},
+    {"source":4,"target":21,"type":"influenced","note":"被抛概念"},
+    {"source":4,"target":22,"type":"influenced","note":"沉沦概念"},
+    {"source":4,"target":23,"type":"influenced","note":"决断概念"},
+    {"source":5,"target":14,"type":"influenced","note":"焦虑是自由的眩晕"},
+    {"source":5,"target":17,"type":"influenced","note":"人是自己选择的总和"},
+    {"source":5,"target":19,"type":"influenced","note":"他人即地狱"},
+    {"source":1,"target":28,"type":"influenced","note":"生存危机概念源于克尔凯郭尔"},
+    {"source":2,"target":1,"type":"opposed","note":"尼采反对克尔凯郭尔的基督教个体主义"},
+    {"source":5,"target":6,"type":"opposed","note":"加缪反对萨特的存在主义体系与荒谬—自由分歧"},
+    {"source":10,"target":5,"type":"opposed","note":"维特根斯坦沉默问题与萨特话语的张力"},
+    {"source":3,"target":4,"type":"opposed","note":"海德格尔改造并超越胡塞尔的意向性理论"},
+    {"source":9,"target":4,"type":"opposed","note":"柏格森的直觉主义与海德格尔的生存时间相对立"},
+    {"source":5,"target":20,"type":"inherited","note":"继承尼采的上帝之死，推进为存在先于本质"},
+    {"source":6,"target":15,"type":"inherited","note":"继承克尔凯郭尔的焦虑，重构为荒谬"},
+    {"source":7,"target":29,"type":"inherited","note":"继承海德格尔的生存论"},
+    {"source":5,"target":13,"type":"inherited","note":"萨特继承海德格尔的本真性"},
+    {"source":5,"target":16,"type":"inherited","note":"继承尼采的自由观"},
+    {"source":14,"target":1,"type":"inherited","note":"焦虑概念继承克尔凯郭尔"},
+    {"source":12,"target":4,"type":"inherited","note":"向死而生由海德格尔提出"},
+    {"source":24,"target":2,"type":"inherited","note":"上帝之死由尼采提出"},
+    {"source":15,"target":6,"type":"inherited","note":"荒谬由加缪系统化"},
+    {"source":16,"target":5,"type":"inherited","note":"自由由萨特体系化"},
+    {"source":17,"target":5,"type":"inherited","note":"选择由萨特体系化"},
+    {"source":18,"target":5,"type":"inherited","note":"责任由萨特体系化"},
+    {"source":19,"target":5,"type":"inherited","note":"他者由萨特体系化"}
+  ]
+};
+
+// 边类型 → 颜色
+var EDGE_COLORS = { influenced: "#4ecdc4", opposed: "#e74c3c", inherited: "#9b8cff" };
+var NODE_COLORS = { person: "#7fd4ff", concept: "#ffd07f" };
+
+// ---- SVG 画布 ----
+var width = window.innerWidth, height = window.innerHeight;
+var svg = d3.select("#graph").attr("width", width).attr("height", height);
+var g = svg.append("g");
+
+// 缩放
+var zoom = d3.zoom().scaleExtent([0.3, 3]).on("zoom", function(ev) {
+  g.attr("transform", ev.transform);
+});
+svg.call(zoom);
+
+// 节点 / 边（边引用节点 id）
+var nodes = DATA.nodes.map(function(d) { return Object.assign({}, d); });
+var links = DATA.edges.map(function(d) { return Object.assign({}, d); });
+
+// 邻接表（用于悬停高亮）
+var adj = {};
+nodes.forEach(function(n) { adj[n.id] = new Set([n.id]); });
+links.forEach(function(l) {
+  adj[l.source].add(l.target);
+  adj[l.target].add(l.source);
+});
+
+// 力导向布局
+var simulation = d3.forceSimulation(nodes)
+  .force("link", d3.forceLink(links).id(function(d) { return d.id; }).distance(90))
+  .force("charge", d3.forceManyBody().strength(-400))
+  .force("center", d3.forceCenter(width / 2, height / 2))
+  .force("collide", d3.forceCollide(36));
+
+// 边
+var link = g.append("g").selectAll("line")
+  .data(links).join("line")
+  .attr("stroke", function(d) { return EDGE_COLORS[d.type] || "#888"; })
+  .attr("stroke-width", function(d) { return d.type === "opposed" ? 2.4 : 1.6; })
+  .attr("stroke-opacity", 0.55)
+  .attr("stroke-dasharray", function(d) { return d.type === "opposed" ? "5,3" : null; });
+
+// 节点
+var node = g.append("g").selectAll("g")
+  .data(nodes).join("g")
+  .call(d3.drag()
+    .on("start", function(ev, d) { if (!ev.active) simulation.alphaTarget(0.3).restart(); d.fx = d.x; d.fy = d.y; })
+    .on("drag", function(ev, d) { d.fx = ev.x; d.fy = ev.y; })
+    .on("end", function(ev, d) { if (!ev.active) simulation.alphaTarget(0); d.fx = null; d.fy = null; })
+  );
+
+// 人物=圆，概念=方
+node.append(function(d) {
+  var s = d3.create("svg");
+  if (d.type === "person") {
+    s.append("circle").attr("r", 13).attr("fill", NODE_COLORS.person).attr("stroke", "#fff").attr("stroke-width", 1.5);
+  } else {
+    s.append("rect").attr("x", -11).attr("y", -11).attr("width", 22).attr("height", 22)
+      .attr("rx", 4).attr("fill", NODE_COLORS.concept).attr("stroke", "#fff").attr("stroke-width", 1.5);
+  }
+  return s.node();
+});
+
+// 标签
+node.append("text")
+  .text(function(d) { return d.name; })
+  .attr("dy", 30).attr("text-anchor", "middle")
+  .attr("fill", "#dfe6f0").attr("font-size", 12);
+
+// tooltip
+var tooltip = d3.select("#tooltip");
+node.on("mouseover", function(ev, d) {
+  // 高亮邻居
+  var neighbors = adj[d.id];
+  node.transition().duration(150)
+    .style("opacity", function(o) { return neighbors.has(o.id) ? 1 : 0.15; });
+  link.transition().duration(150)
+    .style("opacity", function(o) {
+      return (o.source.id === d.id || o.target.id === d.id) ? 0.95 : 0.05;
+    });
+
+  // 统计该节点的关系
+  var out = links.filter(function(l) { return l.source.id === d.id; });
+  var inn = links.filter(function(l) { return l.target.id === d.id; });
+  var html = "<b style='font-size:14px;color:" + NODE_COLORS[d.type] + "'>" + d.name + "</b>";
+  html += "<br>" + (d.label || "");
+  if (d.era) html += " <span style='color:#8a97a8'>(" + d.era + ")</span>";
+  html += "<br><span style='color:#8a97a8'>出边 " + out.length + " · 入边 " + inn.length + "</span>";
+  tooltip.html(html).style("opacity", 1);
+  tooltip.style("left", (ev.pageX + 14) + "px").style("top", (ev.pageY + 14) + "px");
+})
+.on("mousemove", function(ev) {
+  tooltip.style("left", (ev.pageX + 14) + "px").style("top", (ev.pageY + 14) + "px");
+})
+.on("mouseout", function() {
+  node.transition().duration(200).style("opacity", 1);
+  link.transition().duration(200).style("opacity", 0.55);
+  tooltip.style("opacity", 0);
+});
+
+// 节点位置更新
+simulation.on("tick", function() {
+  link.attr("x1", function(d) { return d.source.x; })
+      .attr("y1", function(d) { return d.source.y; })
+      .attr("x2", function(d) { return d.target.x; })
+      .attr("y2", function(d) { return d.target.y; });
+  node.attr("transform", function(d) { return "translate(" + d.x + "," + d.y + ")"; });
+});
+
+// 复位按钮
+document.getElementById("btn-reset").addEventListener("click", function() {
+  svg.transition().duration(500).call(zoom.transform, d3.zoomIdentity);
+});
+
+// 点击空白处也复位高亮
+svg.on("click", function(ev) {
+  if (ev.target === this || ev.target.tagName === "svg") {
+    node.transition().duration(200).style("opacity", 1);
+    link.transition().duration(200).style("opacity", 0.55);
+  }
+});
+</script>
+</body>
+</html>

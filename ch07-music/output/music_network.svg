@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="560" viewBox="0 0 760 560" font-family="Microsoft YaHei, SimHei, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="380" y="28" text-anchor="middle" font-size="16" font-weight="bold" fill="#2c3e50">音乐合作网络（红色 = PageRank Top-5）</text>
+<line x1="195.8" y1="119.2" x2="471.9" y2="107.4" stroke="#b0b0b0" stroke-width="1.0" opacity="0.7"/>
+<line x1="195.8" y1="119.2" x2="627.1" y2="173.8" stroke="#b0b0b0" stroke-width="0.7" opacity="0.7"/>
+<line x1="195.8" y1="119.2" x2="298.9" y2="100.3" stroke="#b0b0b0" stroke-width="0.5" opacity="0.7"/>
+<line x1="94.6" y1="293.8" x2="471.9" y2="107.4" stroke="#b0b0b0" stroke-width="0.6" opacity="0.7"/>
+<line x1="134.3" y1="410.2" x2="471.9" y2="107.4" stroke="#b0b0b0" stroke-width="0.4" opacity="0.7"/>
+<line x1="109.1" y1="342.8" x2="627.1" y2="173.8" stroke="#b0b0b0" stroke-width="0.9" opacity="0.7"/>
+<line x1="109.1" y1="342.8" x2="669.7" y2="229.2" stroke="#b0b0b0" stroke-width="0.8" opacity="0.7"/>
+<line x1="372.1" y1="491.7" x2="627.1" y2="173.8" stroke="#b0b0b0" stroke-width="0.4" opacity="0.7"/>
+<line x1="468.7" y1="472.7" x2="109.1" y2="342.8" stroke="#b0b0b0" stroke-width="0.6" opacity="0.7"/>
+<line x1="468.7" y1="472.7" x2="669.7" y2="229.2" stroke="#b0b0b0" stroke-width="0.5" opacity="0.7"/>
+<line x1="468.7" y1="472.7" x2="549.4" y2="127.9" stroke="#b0b0b0" stroke-width="0.4" opacity="0.7"/>
+<line x1="155.0" y1="168.4" x2="549.4" y2="127.9" stroke="#b0b0b0" stroke-width="0.5" opacity="0.7"/>
+<line x1="653.3" y1="347.0" x2="155.0" y2="168.4" stroke="#b0b0b0" stroke-width="0.4" opacity="0.7"/>
+<line x1="677.9" y1="280.9" x2="653.3" y2="347.0" stroke="#b0b0b0" stroke-width="0.6" opacity="0.7"/>
+<line x1="677.9" y1="280.9" x2="388.6" y2="92.8" stroke="#b0b0b0" stroke-width="0.7" opacity="0.7"/>
+<line x1="211.4" y1="454.0" x2="388.6" y2="92.8" stroke="#b0b0b0" stroke-width="0.5" opacity="0.7"/>
+<line x1="563.8" y1="445.2" x2="211.4" y2="454.0" stroke="#b0b0b0" stroke-width="0.9" opacity="0.7"/>
+<line x1="563.8" y1="445.2" x2="275.9" y2="476.0" stroke="#b0b0b0" stroke-width="0.4" opacity="0.7"/>
+<line x1="624.5" y1="411.9" x2="275.9" y2="476.0" stroke="#b0b0b0" stroke-width="0.4" opacity="0.7"/>
+<line x1="624.5" y1="411.9" x2="95.9" y2="221.1" stroke="#b0b0b0" stroke-width="0.4" opacity="0.7"/>
+<circle cx="471.9" cy="107.4" r="11.0" fill="#c0392b" opacity="0.9"/>
+<text x="471.9" y="91.4" text-anchor="middle" font-size="9" fill="#333">Miles Davis</text>
+<circle cx="195.8" cy="119.2" r="11.5" fill="#c0392b" opacity="0.9"/>
+<text x="195.8" y="102.7" text-anchor="middle" font-size="9" fill="#333">John Coltrane</text>
+<circle cx="94.6" cy="293.8" r="7.5" fill="#2980b9" opacity="0.9"/>
+<text x="94.6" y="281.3" text-anchor="middle" font-size="9" fill="#333">Horace Silver</text>
+<circle cx="134.3" cy="410.2" r="7.0" fill="#2980b9" opacity="0.9"/>
+<text x="134.3" y="398.2" text-anchor="middle" font-size="9" fill="#333">Herb Ellis</text>
+<circle cx="627.1" cy="173.8" r="11.0" fill="#c0392b" opacity="0.9"/>
+<text x="627.1" y="157.8" text-anchor="middle" font-size="9" fill="#333">Thelonious Monk</text>
+<circle cx="298.9" cy="100.3" r="7.2" fill="#2980b9" opacity="0.9"/>
+<text x="298.9" y="88.0" text-anchor="middle" font-size="9" fill="#333">Kenny Burrell</text>
+<circle cx="109.1" cy="342.8" r="11.8" fill="#c0392b" opacity="0.9"/>
+<text x="109.1" y="326.1" text-anchor="middle" font-size="9" fill="#333">Herbie Hancock</text>
+<circle cx="372.1" cy="491.7" r="7.0" fill="#2980b9" opacity="0.9"/>
+<text x="372.1" y="479.7" text-anchor="middle" font-size="9" fill="#333">Coleman Hawkins</text>
+<circle cx="669.7" cy="229.2" r="9.2" fill="#2980b9" opacity="0.9"/>
+<text x="669.7" y="214.9" text-anchor="middle" font-size="9" fill="#333">Wayne Shorter</text>
+<circle cx="468.7" cy="472.7" r="9.8" fill="#2980b9" opacity="0.9"/>
+<text x="468.7" y="458.0" text-anchor="middle" font-size="9" fill="#333">Chick Corea</text>
+<circle cx="549.4" cy="127.9" r="8.2" fill="#2980b9" opacity="0.9"/>
+<text x="549.4" y="114.7" text-anchor="middle" font-size="9" fill="#333">Ron Carter</text>
+<circle cx="155.0" cy="168.4" r="8.0" fill="#2980b9" opacity="0.9"/>
+<text x="155.0" y="155.4" text-anchor="middle" font-size="9" fill="#333">Jackie McLean</text>
+<circle cx="653.3" cy="347.0" r="8.2" fill="#2980b9" opacity="0.9"/>
+<text x="653.3" y="333.7" text-anchor="middle" font-size="9" fill="#333">Benny Golson</text>
+<circle cx="677.9" cy="280.9" r="9.2" fill="#2980b9" opacity="0.9"/>
+<text x="677.9" y="266.6" text-anchor="middle" font-size="9" fill="#333">Art Blakey</text>
+<circle cx="388.6" cy="92.8" r="9.0" fill="#2980b9" opacity="0.9"/>
+<text x="388.6" y="78.8" text-anchor="middle" font-size="9" fill="#333">Max Roach</text>
+<circle cx="211.4" cy="454.0" r="9.5" fill="#2980b9" opacity="0.9"/>
+<text x="211.4" y="439.5" text-anchor="middle" font-size="9" fill="#333">Dizzy Gillespie</text>
+<circle cx="563.8" cy="445.2" r="9.2" fill="#c0392b" opacity="0.9"/>
+<text x="563.8" y="430.9" text-anchor="middle" font-size="9" fill="#333">Charlie Parker</text>
+<circle cx="275.9" cy="476.0" r="7.8" fill="#2980b9" opacity="0.9"/>
+<text x="275.9" y="463.2" text-anchor="middle" font-size="9" fill="#333">Count Basie</text>
+<circle cx="624.5" cy="411.9" r="7.2" fill="#2980b9" opacity="0.9"/>
+<text x="624.5" y="399.6" text-anchor="middle" font-size="9" fill="#333">Benny Goodman</text>
+<circle cx="95.9" cy="221.1" r="6.5" fill="#2980b9" opacity="0.9"/>
+<text x="95.9" y="209.6" text-anchor="middle" font-size="9" fill="#333">Humphrey Lyttle</text>
+</svg>

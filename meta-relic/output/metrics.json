@@ -1,0 +1,10 @@
+{
+  "scan_angles": 12,
+  "scan_vertices": 80,
+  "scan_faces": 64,
+  "turntable_frames": 12,
+  "style_samples": 20,
+  "style_accuracy": 1.0,
+  "bib_entries": 8,
+  "steps": 5
+}

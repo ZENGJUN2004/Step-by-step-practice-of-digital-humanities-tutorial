@@ -1,0 +1,12 @@
+{
+  "news": 30,
+  "days": 6,
+  "categories": 5,
+  "entities": 7,
+  "entity_types": {
+    "机构": 7
+  },
+  "classified_correct": 30,
+  "bib_entries": 8,
+  "steps": 8
+}

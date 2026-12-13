@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>《红楼梦》数字人文全景展厅</title>
+<style>
+  body { margin:0; font-family:"Microsoft YaHei",sans-serif; background:#20242b; color:#eee; text-align:center; }
+  h1 { font-size:20px; padding:18px 0 6px; margin:0; }
+  p.tip { font-size:13px; color:#9aa4b2; margin:0 0 12px; }
+  #scene { width:900px; max-width:96vw; margin:0 auto; background:#2c313a; border-radius:12px; overflow:hidden; }
+  #panel { max-width:760px; margin:16px auto 40px; padding:16px 20px; background:#2c313a;
+            border-radius:10px; text-align:left; min-height:90px; }
+  #panel h2 { font-size:17px; margin:0 0 8px; color:#e6c07b; }
+  #panel p { font-size:14px; line-height:1.7; color:#c8ced8; margin:0; }
+  button { background:#3c4450; color:#eee; border:1px solid #5a6472; border-radius:6px;
+            padding:6px 14px; cursor:pointer; margin:0 4px; }
+  button:hover { background:#4a5563; }
+</style>
+</head>
+<body>
+<h1>《红楼梦》数字人文全景展厅</h1>
+<p class="tip">点击展品查看说明；用左右方向键切换视角。本页为离线 SVG 版本，不依赖 Three.js。</p>
+<div id="scene">
+<svg id="svg" viewBox="0 0 900 480" width="100%" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="480" fill="#2c313a"/>
+  <g id="world">
+    <polygon points="0,120 900,120 900,480 0,480" fill="#3a414c"/>
+    <polygon points="0,120 900,120 780,60 120,60" fill="#454d59"/>
+    <rect x="0" y="118" width="900" height="4" fill="#5a6472"/>
+    <line x1="0" y1="360" x2="900" y2="360" stroke="#222831" stroke-width="3"/>
+    
+<g class="exhibit" data-id="w" transform="translate(70,250)" style="cursor:pointer">
+  <rect x="-52" y="-72" width="104" height="144" rx="6" fill="#ffffff" stroke="#c0392b" stroke-width="3"/>
+  <circle cx="0" cy="-28" r="26" fill="#c0392b" opacity="0.75"/>
+  <rect x="-34" y="14" width="68" height="8" rx="4" fill="#c0392b"/>
+  <rect x="-24" y="30" width="48" height="6" rx="3" fill="#d0d0d0"/>
+  <text x="0" y="118" text-anchor="middle" font-size="12" fill="#444">词频地形</text>
+</g>
+<g class="exhibit" data-id="n" transform="translate(220,250)" style="cursor:pointer">
+  <rect x="-52" y="-72" width="104" height="144" rx="6" fill="#ffffff" stroke="#2980b9" stroke-width="3"/>
+  <circle cx="0" cy="-28" r="26" fill="#2980b9" opacity="0.75"/>
+  <rect x="-34" y="14" width="68" height="8" rx="4" fill="#2980b9"/>
+  <rect x="-24" y="30" width="48" height="6" rx="3" fill="#d0d0d0"/>
+  <text x="0" y="118" text-anchor="middle" font-size="12" fill="#444">人物网络</text>
+</g>
+<g class="exhibit" data-id="c" transform="translate(370,250)" style="cursor:pointer">
+  <rect x="-52" y="-72" width="104" height="144" rx="6" fill="#ffffff" stroke="#8e44ad" stroke-width="3"/>
+  <circle cx="0" cy="-28" r="26" fill="#8e44ad" opacity="0.75"/>
+  <rect x="-34" y="14" width="68" height="8" rx="4" fill="#8e44ad"/>
+  <rect x="-24" y="30" width="48" height="6" rx="3" fill="#d0d0d0"/>
+  <text x="0" y="118" text-anchor="middle" font-size="12" fill="#444">“贾宝玉”语义场</text>
+</g>
+<g class="exhibit" data-id="s" transform="translate(520,250)" style="cursor:pointer">
+  <rect x="-52" y="-72" width="104" height="144" rx="6" fill="#ffffff" stroke="#27ae60" stroke-width="3"/>
+  <circle cx="0" cy="-28" r="26" fill="#27ae60" opacity="0.75"/>
+  <rect x="-34" y="14" width="68" height="8" rx="4" fill="#27ae60"/>
+  <rect x="-24" y="30" width="48" height="6" rx="3" fill="#d0d0d0"/>
+  <text x="0" y="118" text-anchor="middle" font-size="12" fill="#444">情感起伏</text>
+</g>
+<g class="exhibit" data-id="g" transform="translate(670,250)" style="cursor:pointer">
+  <rect x="-52" y="-72" width="104" height="144" rx="6" fill="#ffffff" stroke="#d35400" stroke-width="3"/>
+  <circle cx="0" cy="-28" r="26" fill="#d35400" opacity="0.75"/>
+  <rect x="-34" y="14" width="68" height="8" rx="4" fill="#d35400"/>
+  <rect x="-24" y="30" width="48" height="6" rx="3" fill="#d0d0d0"/>
+  <text x="0" y="118" text-anchor="middle" font-size="12" fill="#444">关系图谱</text>
+</g>
+  </g>
+</svg>
+</div>
+<p style="margin-top:12px">
+  <button id="left">← 上一视角</button>
+  <button id="right">下一视角 →</button>
+</p>
+<div id="panel"><h2>请点击一件展品</h2><p>展品说明会显示在这里。</p></div>
+<script>
+const exhibits = [{"id": "w", "title": "词频地形", "era": "2-A 文本挖掘", "color": "#c0392b", "desc": "对 80 回语料分词后统计高频词，并用 TF-IDF 比较前后 40 回的用词漂移。词表与漂移图见步骤 1 产物。"}, {"id": "n", "title": "人物网络", "era": "2-B 对话网络", "color": "#2980b9", "desc": "以人物对话共现构建加权网络，度数最高的是 贾宝玉（375）。节点越大代表对话越多。"}, {"id": "c", "title": "“贾宝玉”语义场", "era": "3-A 搭配词", "color": "#8e44ad", "desc": "把步骤 2 选出的核心人物“贾宝玉”作为关键词，在步骤 1 的分词结果上统计窗口共现，按互信息排序得到搭配词语义场。"}, {"id": "s", "title": "情感起伏", "era": "4-B 情感曲线", "color": "#27ae60", "desc": "逐回情感打分绘成曲线。词典按红楼梦用词扩充，分数仅用于同一作品内部的回目比较。"}, {"id": "g", "title": "关系图谱", "era": "6-A 知识图谱", "color": "#d35400", "desc": "复用 6-A 力导向布局，把人物关系排布成可点击的图谱；节点大小沿用步骤 2 的对话度数。"}];
+const world = document.getElementById('world');
+const panel = document.getElementById('panel');
+let view = 0;
+const views = [0, -60, -120];
+function render() {
+  world.setAttribute('transform', 'translate(' + views[view] + ',0)');
+}
+document.querySelectorAll('.exhibit').forEach(el => {
+  el.addEventListener('click', () => {
+    const e = exhibits.find(x => x.id === el.dataset.id);
+    panel.innerHTML = '<h2>' + e.title + ' · ' + e.era + '</h2><p>' + e.desc + '</p>';
+    document.querySelectorAll('.exhibit rect').forEach(r => r.setAttribute('stroke-width','3'));
+    el.querySelector('rect').setAttribute('stroke-width','6');
+  });
+});
+document.getElementById('left').onclick = () => { view = (view + views.length - 1) % views.length; render(); };
+document.getElementById('right').onclick = () => { view = (view + 1) % views.length; render(); };
+document.addEventListener('keydown', e => {
+  if (e.key === 'ArrowLeft') document.getElementById('left').click();
+  if (e.key === 'ArrowRight') document.getElementById('right').click();
+});
+</script>
+</body>
+</html>

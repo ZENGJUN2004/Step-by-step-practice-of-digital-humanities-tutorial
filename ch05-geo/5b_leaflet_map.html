@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>唐代诗人游历轨迹 · 练习 5-B</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<style>
+  html, body { height: 100%; margin: 0; padding: 0; }
+  #map { height: 100%; width: 100%; }
+  .panel {
+    position: absolute; top: 10px; left: 10px; z-index: 1000;
+    background: rgba(255,255,255,0.95); padding: 12px 18px;
+    border-radius: 8px; font-family: "Microsoft YaHei", sans-serif;
+    max-width: 340px; box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  }
+  .panel h1 { margin: 0 0 6px; font-size: 16px; color: #2c3e50; }
+  .panel p { margin: 4px 0; font-size: 13px; color: #555; }
+  .legend {
+    position: absolute; bottom: 10px; left: 10px; z-index: 1000;
+    background: rgba(255,255,255,0.95); padding: 10px 14px;
+    border-radius: 8px; font-family: "Microsoft YaHei", sans-serif;
+    font-size: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  }
+  .legend div { display: flex; align-items: center; gap: 6px; margin: 3px 0; }
+  .dot { width: 12px; height: 12px; border-radius: 50%; }
+  .line { width: 16px; height: 3px; border-radius: 2px; }
+</style>
+</head>
+<body>
+<div class="panel">
+  <h1>唐代诗人游历轨迹</h1>
+  <p>10 个城市-事件节点 · 6 条游历路线</p>
+  <p style="font-size:11px;color:#999;">点击圆点查看事件详情<br>悬停路线查看诗人</p>
+</div>
+<div id="map"></div>
+<div class="legend">
+  <div><span class="dot" style="background:#e74c3c"></span> 李白</div>
+  <div><span class="dot" style="background:#3498db"></span> 杜甫</div>
+  <div><span class="dot" style="background:#2ecc71"></span> 王维</div>
+  <div><span class="dot" style="background:#f39c12"></span> 李商隐</div>
+  <div style="margin-top:6px;border-top:1px solid #ddd;padding-top:6px;">
+    <span class="line" style="background:#e74c3c"></span> 游历路线
+  </div>
+</div>
+
+<script>
+// ---- 数据（直接内嵌，无外部依赖） ----
+var DATA = {
+  "title": "唐代诗人游历轨迹",
+  "points": [
+    {"id":1,"poet":"李白","city":"碎叶城","lat":44.51,"lon":73.10,"year":701,"event":"出生"},
+    {"id":2,"poet":"李白","city":"成都","lat":30.57,"lon":104.06,"year":708,"event":"随父迁居，开始读书"},
+    {"id":3,"poet":"李白","city":"长安","lat":34.34,"lon":108.94,"year":742,"event":"入翰林院供奉"},
+    {"id":4,"poet":"李白","city":"江陵","lat":30.33,"lon":112.24,"year":754,"event":"被赐金放还"},
+    {"id":5,"poet":"杜甫","city":"巩县","lat":34.82,"lon":113.01,"year":712,"event":"出生"},
+    {"id":6,"poet":"杜甫","city":"洛阳","lat":34.62,"lon":112.45,"year":725,"event":"赴考不第"},
+    {"id":7,"poet":"杜甫","city":"成都","lat":30.57,"lon":104.06,"year":759,"event":"建草堂定居"},
+    {"id":8,"poet":"王维","city":"蒲州","lat":34.90,"lon":110.87,"year":701,"event":"出生"},
+    {"id":9,"poet":"王维","city":"长安","lat":34.34,"lon":108.94,"year":731,"event":"进士及第"},
+    {"id":10,"poet":"李商隐","city":"荥阳","lat":34.80,"lon":113.51,"year":813,"event":"出生"}
+  ],
+  "routes": [
+    {"poet":"李白","from":1,"to":2},
+    {"poet":"李白","from":2,"to":3},
+    {"poet":"李白","from":3,"to":4},
+    {"poet":"杜甫","from":5,"to":6},
+    {"poet":"杜甫","from":6,"to":7},
+    {"poet":"王维","from":8,"to":9}
+  ]
+};
+
+// 诗人 → 颜色
+var POET_COLORS = {
+  "李白": "#e74c3c",
+  "杜甫": "#3498db",
+  "王维": "#2ecc71",
+  "李商隐": "#f39c12"
+};
+
+// ---- 地图初始化 ----
+var map = L.map('map').setView([34, 108], 4);
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+  attribution: '&copy; OpenStreetMap contributors',
+  maxZoom: 12
+}).addTo(map);
+
+// 查找点
+function findPoint(id) {
+  return DATA.points.find(function(p) { return p.id === id; });
+}
+
+// ---- 画路线（折线） ----
+DATA.routes.forEach(function(r) {
+  var from = findPoint(r.from);
+  var to = findPoint(r.to);
+  if (!from || !to) return;
+  var color = POET_COLORS[r.poet] || "#888";
+
+  var line = L.polyline(
+    [[from.lat, from.lon], [to.lat, to.lon]],
+    {
+      color: color,
+      weight: 3,
+      opacity: 0.7,
+      dashArray: "6,4"
+    }
+  ).addTo(map);
+
+  line.bindTooltip(
+    '<b>' + r.poet + '</b> 游历路线',
+    { permanent: false, direction: "top" }
+  );
+});
+
+// ---- 画事件点（圆点） ----
+DATA.points.forEach(function(p) {
+  var color = POET_COLORS[p.poet] || "#888";
+  var marker = L.circleMarker([p.lat, p.lon], {
+    radius: 9,
+    color: color,
+    fillColor: color,
+    fillOpacity: 0.85,
+    weight: 2
+  }).addTo(map);
+
+  var popup = document.createElement('div');
+  popup.innerHTML =
+    '<div style="font-family:Microsoft YaHei;font-size:13px;max-width:220px;">' +
+      '<b style="font-size:15px;color:' + color + ';">' + p.poet + '</b><br>' +
+      '<span style="color:#666;">' + p.year + ' 年</span><br>' +
+      '<b>' + p.city + '</b><br>' +
+      '<span style="color:#444;">' + p.event + '</span><br>' +
+      '<small style="color:#999;">(' + p.lat.toFixed(2) + ', ' + p.lon.toFixed(2) + ')</small>' +
+    '</div>';
+  marker.bindPopup(popup);
+  marker.bindTooltip(p.poet + ' · ' + p.city, { direction: "top", offset: [0, -8] });
+});
+
+// ---- 自动缩放至所有点 ----
+var allCoords = DATA.points.map(function(p) { return [p.lat, p.lon]; });
+if (allCoords.length > 0) {
+  map.fitBounds(allCoords, { padding: [50, 50] });
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,101 @@
+{
+  "type": "FeatureCollection",
+  "name": "tang_poet_birthplaces_offline",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1,
+          44.51
+        ]
+      },
+      "properties": {
+        "poet": "李白",
+        "era": "唐",
+        "birth_year": "701",
+        "death_year": "762",
+        "birthplace": "碎叶城",
+        "modern_city": "吉尔吉斯斯坦托克马克附近",
+        "coordinate_source": "内置样例坐标（教学用近似值）"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.01,
+          34.82
+        ]
+      },
+      "properties": {
+        "poet": "杜甫",
+        "era": "唐",
+        "birth_year": "712",
+        "death_year": "770",
+        "birthplace": "河南巩县",
+        "modern_city": "河南省巩义市",
+        "coordinate_source": "内置样例坐标（教学用近似值）"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.72,
+          34.4
+        ]
+      },
+      "properties": {
+        "poet": "白居易",
+        "era": "唐",
+        "birth_year": "772",
+        "death_year": "846",
+        "birthplace": "河南新郑",
+        "modern_city": "河南省新郑市",
+        "coordinate_source": "内置样例坐标（教学用近似值）"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          110.87,
+          34.9
+        ]
+      },
+      "properties": {
+        "poet": "王维",
+        "era": "唐",
+        "birth_year": "701",
+        "death_year": "761",
+        "birthplace": "山西蒲州",
+        "modern_city": "山西省永济市",
+        "coordinate_source": "内置样例坐标（教学用近似值）"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.51,
+          34.8
+        ]
+      },
+      "properties": {
+        "poet": "李商隐",
+        "era": "唐",
+        "birth_year": "813",
+        "death_year": "858",
+        "birthplace": "河南荥阳",
+        "modern_city": "河南省郑州市荥阳区",
+        "coordinate_source": "内置样例坐标（教学用近似值）"
+      }
+    }
+  ]
+}

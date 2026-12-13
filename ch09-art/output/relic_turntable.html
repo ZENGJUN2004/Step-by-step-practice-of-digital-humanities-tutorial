@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>数字文物转台 · 第 9 章</title>
+<style>
+  body { font-family: "Microsoft YaHei", sans-serif; background: #f5f1ea; color: #4a3b2c;
+         margin: 0; padding: 24px; text-align: center; }
+  h1 { font-size: 20px; }
+  #stage { background: #fff; display: inline-block; border-radius: 12px;
+            box-shadow: 0 4px 18px rgba(0,0,0,.08); }
+  img { width: 360px; height: 420px; display: block; }
+  .bar { margin: 16px auto; max-width: 420px; display: flex; gap: 10px; align-items: center; }
+  button { padding: 6px 14px; cursor: pointer; }
+  input[type=range] { flex: 1; }
+  p.note { font-size: 13px; color: #7a6a5a; max-width: 640px; margin: 12px auto; }
+</style>
+</head>
+<body>
+<h1>数字文物转台（程序化陶罐 · 教学模型）</h1>
+<div id="stage"><img id="viewer" src="relic_frames/frame_01.svg" alt="旋转中的陶罐"></div>
+<div class="bar">
+  <button id="prev">上一帧</button>
+  <button id="toggle">暂停</button>
+  <button id="next">下一帧</button>
+  <input id="seek" type="range" min="0" max="11" value="0">
+</div>
+<p class="note">本展示由纯 HTML + SVG 实现，无外部依赖。真实项目可用 Meshroom 重建模型后导入 Blender 渲染，或用 Three.js 加载 .gltf 实现自由视角。</p>
+<script>
+const frames = ["relic_frames/frame_01.svg", "relic_frames/frame_02.svg", "relic_frames/frame_03.svg", "relic_frames/frame_04.svg", "relic_frames/frame_05.svg", "relic_frames/frame_06.svg", "relic_frames/frame_07.svg", "relic_frames/frame_08.svg", "relic_frames/frame_09.svg", "relic_frames/frame_10.svg", "relic_frames/frame_11.svg", "relic_frames/frame_12.svg"];
+let i = 0, playing = true;
+const img = document.getElementById('viewer');
+const seek = document.getElementById('seek');
+function show(n) { i = (n + frames.length) % frames.length; img.src = frames[i]; seek.value = i; }
+document.getElementById('prev').onclick = () => show(i - 1);
+document.getElementById('next').onclick = () => show(i + 1);
+document.getElementById('toggle').onclick = e => { playing = !playing; e.target.textContent = playing ? '暂停' : '播放'; };
+seek.oninput = e => show(parseInt(e.target.value));
+setInterval(() => { if (playing) show(i + 1); }, 700);
+</script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="420" viewBox="0 0 360 420" font-family="Microsoft YaHei, sans-serif">
+<rect width="100%" height="100%" fill="#faf7f2"/>
+<text x="180" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#5b4636">程序化陶罐 · 转台视角</text>
+<ellipse cx="180" cy="346" rx="140" ry="16" fill="#e6ded2"/>
+<polygon points="114.0,340.0 90.0,316.0 66.0,286.0 54.0,250.0 60.0,205.0 84.0,160.0 114.0,124.0 108.0,100.0 96.0,82.0 99.0,70.0 261.0,70.0 264.0,82.0 252.0,100.0 246.0,124.0 276.0,160.0 300.0,205.0 306.0,250.0 294.0,286.0 270.0,316.0 246.0,340.0" fill="#c99a6a" stroke="#7a5a3c" stroke-width="2"/>
+<path d="M 205.0 325.0 Q 223.0 200.0 205.0 85.0" fill="none" stroke="#8a4b2a" stroke-width="2" opacity="0.7"/>
+<path d="M 230.0 325.0 Q 248.0 200.0 230.0 85.0" fill="none" stroke="#8a4b2a" stroke-width="2" opacity="0.7"/>
+<path d="M 105.0 325.0 Q 123.0 200.0 105.0 85.0" fill="none" stroke="#8a4b2a" stroke-width="2" opacity="0.7"/>
+<path d="M 130.0 325.0 Q 148.0 200.0 130.0 85.0" fill="none" stroke="#8a4b2a" stroke-width="2" opacity="0.7"/>
+<path d="M 155.0 325.0 Q 173.0 200.0 155.0 85.0" fill="none" stroke="#8a4b2a" stroke-width="2" opacity="0.7"/>
+<path d="M 180.0 325.0 Q 198.0 200.0 180.0 85.0" fill="none" stroke="#8a4b2a" stroke-width="2" opacity="0.7"/>
+<ellipse cx="180" cy="70.0" rx="81.0" ry="9" fill="#a8784c" stroke="#7a5a3c" stroke-width="2"/>
+<text x="180" y="398" text-anchor="middle" font-size="12" fill="#7a6a5a">第 08/12 帧 · 旋转 240°</text>
+</svg>

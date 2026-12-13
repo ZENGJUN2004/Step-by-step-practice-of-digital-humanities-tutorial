@@ -1,0 +1,62 @@
+[
+  {
+    "step": "1",
+    "tool": "5-A 诗人籍贯",
+    "input": "诗人表 5 人",
+    "output": [
+      "poet_birthplaces.geojson",
+      "poet_birthplaces.svg"
+    ],
+    "note": "复用 5a.load_poets / export_geojson / svg_map；坐标是内置教学近似值"
+  },
+  {
+    "step": "2",
+    "tool": "5-B 轨迹地图",
+    "input": "轨迹点 10 个 / 路线 6 条",
+    "output": [
+      "trajectory_map.html",
+      "trajectory_points.csv"
+    ],
+    "note": "复用 ch05 轨迹数据；地理点串成路线，可按诗人筛选"
+  },
+  {
+    "step": "3",
+    "tool": "4-A 主题聚类",
+    "input": "诗歌 23 首 / 词表 61 词 / 4 簇",
+    "output": [
+      "topic_clusters.csv",
+      "topic_radar.svg"
+    ],
+    "note": "复用 4a 的 TF-IDF + KMeans；语料换成唐代诗歌节选"
+  },
+  {
+    "step": "4",
+    "tool": "4-B 情感曲线",
+    "input": "诗歌 23 首（词典按唐诗用词扩充）",
+    "output": [
+      "poem_sentiment.csv",
+      "sentiment_curve.svg"
+    ],
+    "note": "复用 4b.score_text；逐诗打分，情感分仅用于本语料内部比较"
+  },
+  {
+    "step": "5",
+    "tool": "3-A 搭配词",
+    "input": "诗歌 tokens 67 个 + 意象关键词“明月”",
+    "output": [
+      "imagery_collocation.csv",
+      "imagery_collocation.svg"
+    ],
+    "note": "复用 3a.collocations；关键词取自唐诗高频意象"
+  },
+  {
+    "step": "6",
+    "tool": "12-A 虚拟展厅",
+    "input": "前五步产物 → 5 件展品",
+    "output": [
+      "final_gallery.html",
+      "exhibits.json"
+    ],
+    "note": "复用 12a.build_html；把综合项目打包成可逛的展厅"
+  }
+]

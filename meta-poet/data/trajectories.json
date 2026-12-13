@@ -1,0 +1,24 @@
+{
+  "title": "唐代诗人游历轨迹（示例）",
+  "description": "10 个城市-事件节点，演示 Leaflet.js 交互轨迹图",
+  "points": [
+    {"id": 1, "poet": "李白", "city": "碎叶城", "lat": 44.51, "lon": 73.10, "year": 701, "event": "出生"},
+    {"id": 2, "poet": "李白", "city": "成都", "lat": 30.57, "lon": 104.06, "year": 708, "event": "随父迁居，开始读书"},
+    {"id": 3, "poet": "李白", "city": "长安", "lat": 34.34, "lon": 108.94, "year": 742, "event": "入翰林院供奉"},
+    {"id": 4, "poet": "李白", "city": "江陵", "lat": 30.33, "lon": 112.24, "year": 754, "event": "被赐金放还"},
+    {"id": 5, "poet": "杜甫", "city": "巩县", "lat": 34.82, "lon": 113.01, "year": 712, "event": "出生"},
+    {"id": 6, "poet": "杜甫", "city": "洛阳", "lat": 34.62, "lon": 112.45, "year": 725, "event": "赴考不第"},
+    {"id": 7, "poet": "杜甫", "city": "成都", "lat": 30.57, "lon": 104.06, "year": 759, "event": "建草堂定居"},
+    {"id": 8, "poet": "王维", "city": "蒲州", "lat": 34.90, "lon": 110.87, "year": 701, "event": "出生"},
+    {"id": 9, "poet": "王维", "city": "长安", "lat": 34.34, "lon": 108.94, "year": 731, "event": "进士及第"},
+    {"id": 10, "poet": "李商隐", "city": "荥阳", "lat": 34.80, "lon": 113.51, "year": 813, "event": "出生"}
+  ],
+  "routes": [
+    {"poet": "李白", "from": 1, "to": 2},
+    {"poet": "李白", "from": 2, "to": 3},
+    {"poet": "李白", "from": 3, "to": 4},
+    {"poet": "杜甫", "from": 5, "to": 6},
+    {"poet": "杜甫", "from": 6, "to": 7},
+    {"poet": "王维", "from": 8, "to": 9}
+  ]
+}

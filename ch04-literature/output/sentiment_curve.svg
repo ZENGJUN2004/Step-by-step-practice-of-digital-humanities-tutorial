@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="460" viewBox="0 0 900 460" font-family="Microsoft YaHei, SimHei, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="450" y="28" text-anchor="middle" font-size="16" font-weight="bold" fill="#2c3e50">《白鹿原》（节选）逐章情感曲线</text>
+<line x1="70.0" y1="400.0" x2="870.0" y2="400.0" stroke="#555" stroke-width="1.2"/>
+<line x1="70.0" y1="400.0" x2="70.0" y2="60.0" stroke="#555" stroke-width="1.2"/>
+<line x1="66.0" y1="400.0" x2="870.0" y2="400.0" stroke="#eee"/>
+<text x="62.0" y="404.0" text-anchor="end" font-size="10" fill="#666">0.00</text>
+<line x1="66.0" y1="332.0" x2="870.0" y2="332.0" stroke="#eee"/>
+<text x="62.0" y="336.0" text-anchor="end" font-size="10" fill="#666">0.20</text>
+<line x1="66.0" y1="264.0" x2="870.0" y2="264.0" stroke="#eee"/>
+<text x="62.0" y="268.0" text-anchor="end" font-size="10" fill="#666">0.41</text>
+<line x1="66.0" y1="196.0" x2="870.0" y2="196.0" stroke="#eee"/>
+<text x="62.0" y="200.0" text-anchor="end" font-size="10" fill="#666">0.61</text>
+<line x1="66.0" y1="128.0" x2="870.0" y2="128.0" stroke="#eee"/>
+<text x="62.0" y="132.0" text-anchor="end" font-size="10" fill="#666">0.82</text>
+<line x1="66.0" y1="60.0" x2="870.0" y2="60.0" stroke="#eee"/>
+<text x="62.0" y="64.0" text-anchor="end" font-size="10" fill="#666">1.02</text>
+<text x="470" y="434" text-anchor="middle" font-size="12" fill="#666">章节序号</text>
+<text x="14" y="230" font-size="12" fill="#666" transform="rotate(-90 14 230)">情感分数（0=负面，1=正面）</text>
+<polyline points="70.0,233.7 158.9,244.8 247.8,275.3 336.7,104.3 425.6,133.9 514.4,305.0 603.3,200.4 692.2,400.0 781.1,178.3 870.0,267.0" fill="none" stroke="#c0392b" stroke-width="2"/>
+<circle cx="70.0" cy="233.7" r="3" fill="#c0392b"/>
+<circle cx="158.9" cy="244.8" r="3" fill="#c0392b"/>
+<circle cx="247.8" cy="275.3" r="3" fill="#c0392b"/>
+<circle cx="336.7" cy="104.3" r="3" fill="#c0392b"/>
+<circle cx="425.6" cy="133.9" r="3" fill="#c0392b"/>
+<circle cx="514.4" cy="305.0" r="3" fill="#c0392b"/>
+<circle cx="603.3" cy="200.4" r="3" fill="#c0392b"/>
+<circle cx="692.2" cy="400.0" r="3" fill="#c0392b"/>
+<circle cx="781.1" cy="178.3" r="3" fill="#c0392b"/>
+<circle cx="870.0" cy="267.0" r="3" fill="#c0392b"/>
+<rect x="716.0" y="32" width="12" height="12" fill="#c0392b"/>
+<text x="732.0" y="42" font-size="11" fill="#444">情感分数</text>
+</svg>

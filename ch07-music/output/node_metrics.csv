@@ -1,0 +1,21 @@
+﻿composer,pagerank,weighted_degree,closeness,is_top5
+Art Blakey,0.0589,13.0,0.2000,False
+Benny Golson,0.0430,9.0,0.2135,False
+Benny Goodman,0.0437,5.0,0.1226,False
+Charlie Parker,0.0664,13.0,0.1520,True
+Chick Corea,0.0558,15.0,0.2289,False
+Coleman Hawkins,0.0201,4.0,0.1727,False
+Count Basie,0.0471,7.0,0.1367,False
+Dizzy Gillespie,0.0658,14.0,0.1681,False
+Herb Ellis,0.0217,4.0,0.1418,False
+Herbie Hancock,0.0792,23.0,0.2209,True
+Horace Silver,0.0287,6.0,0.1418,False
+Humphrey Lyttle,0.0223,2.0,0.1098,False
+Jackie McLean,0.0390,8.0,0.2235,False
+John Coltrane,0.0853,22.0,0.1863,True
+Kenny Burrell,0.0240,5.0,0.1583,False
+Max Roach,0.0544,12.0,0.1845,False
+Miles Davis,0.0833,20.0,0.1638,True
+Ron Carter,0.0408,9.0,0.2289,False
+Thelonious Monk,0.0740,20.0,0.2065,True
+Wayne Shorter,0.0467,13.0,0.2043,False

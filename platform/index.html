@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>数字人文步步练 · 学习平台</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app" id="app">
+
+  <!-- 侧栏 -->
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <div class="brand-mark">数</div>
+      <div class="brand-text">
+        <strong>数字人文步步练</strong>
+        <span> Digital Humanities Lab</span>
+      </div>
+    </div>
+
+    <nav class="side-nav">
+      <button class="nav-item active" data-view="overview"><span class="nav-ico">▦</span>总览</button>
+      <button class="nav-item" data-view="lab"><span class="nav-ico">▶</span>步骤实验室</button>
+      <button class="nav-item" data-view="chapters"><span class="nav-ico">▤</span>练习库</button>
+      <button class="nav-item" data-view="gallery"><span class="nav-ico">▧</span>产出物画廊</button>
+      <button class="nav-item" data-view="meta"><span class="nav-ico">◈</span>综合项目</button>
+      <button class="nav-item" data-view="rubric"><span class="nav-ico">◎</span>评分量表</button>
+      <button class="nav-item" data-view="guide"><span class="nav-ico">?</span>使用指南</button>
+    </nav>
+    <div class="side-section">
+      <div class="side-label">章节 · 点击跳转</div>
+      <div id="chapterNav" class="chapter-nav"></div>
+    </div>
+
+    <div class="side-foot">
+      <div class="progress-ring">
+        <svg viewBox="0 0 44 44" width="44" height="44">
+          <circle cx="22" cy="22" r="18" class="ring-bg"></circle>
+          <circle cx="22" cy="22" r="18" class="ring-fg" id="progressRing"></circle>
+        </svg>
+        <div class="progress-num" id="progressNum">0/27</div>
+      </div>
+      <div class="side-foot-text">
+        <strong id="progressPct">学习进度 0%</strong>
+        <button class="link-btn" id="resetProgress">重置</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- 主区 -->
+  <main class="main">
+    <header class="topbar">
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="菜单">☰</button>
+      <div class="topbar-title" id="viewTitle">总览</div>
+      <div class="topbar-spacer"></div>
+      <div class="search-wrap">
+        <span class="search-ico">⌕</span>
+        <input type="search" id="searchInput" placeholder="搜索章节、练习、工具…" autocomplete="off">
+        <kbd>/</kbd>
+      </div>
+      <button class="icon-btn" id="themeBtn" aria-label="切换主题" title="切换明暗主题">◐</button>
+    </header>
+
+    <div class="content" id="content"><!-- 由 app.js 渲染 --></div>
+    <footer class="foot">
+      数据由 <code>platform/build_manifest.py</code> 从练习库实际文件生成 · 全部离线可用 · 无 CDN 依赖
+    </footer>
+  </main>
+</div>
+
+<!-- 产出物预览弹层 -->
+<div class="modal" id="modal" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-box">
+    <div class="modal-head">
+      <div class="modal-title">
+        <span class="modal-badge" id="modalKind"></span>
+        <strong id="modalName"></strong>
+      </div>
+      <div class="modal-actions">
+        <a class="btn ghost" id="modalOpen" target="_blank" rel="noopener">新窗口打开</a>
+        <button class="icon-btn" data-close aria-label="关闭">✕</button>
+      </div>
+    </div>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="manifest.js"></script>
+<script src="steps.js"></script>
+<script src="steps-extra.js"></script>
+<script src="lab.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

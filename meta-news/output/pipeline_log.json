@@ -1,0 +1,81 @@
+[
+  {
+    "step": "1",
+    "tool": "8-A 新闻采集",
+    "input": "样例新闻 30 条 / 6 天",
+    "output": [
+      "daily_counts.csv",
+      "daily_counts.svg"
+    ],
+    "note": "复用第 8 章样例数据；无网络，逐日统计用 viz 输出"
+  },
+  {
+    "step": "2",
+    "tool": "8-B 分类摘要",
+    "input": "新闻 30 条（关键词规则分类）",
+    "output": [
+      "classified_news.csv",
+      "classification_accuracy.csv"
+    ],
+    "note": "复用 8b.classify / summarize；规则分类准确率 30/30"
+  },
+  {
+    "step": "3",
+    "tool": "10-B 实体抽取",
+    "input": "新闻 30 条 → 实体提及 7 个",
+    "output": [
+      "news_entities.csv"
+    ],
+    "note": "复用 10b.LEXICON 并补新闻机构类；类型分布 {'机构': 7}"
+  },
+  {
+    "step": "4",
+    "tool": "6-A 实体图谱",
+    "input": "30 新闻 + 7 实体 → 7 关联",
+    "output": [
+      "entity_graph.html"
+    ],
+    "note": "复用 6a.layout；把 NER 结果排成可交互关联图"
+  },
+  {
+    "step": "5",
+    "tool": "11-B 信息茧房",
+    "input": "2 周 × 5 类",
+    "output": [
+      "interest_drift.svg",
+      "bubble_index.csv",
+      "diversity.svg"
+    ],
+    "note": "复用 11b 的熵/首位占比公式；窄化为教学模拟，非真实推荐日志"
+  },
+  {
+    "step": "6",
+    "tool": "14-A AI 检测",
+    "input": "新闻标题 30 条",
+    "output": [
+      "news_ai_scores.csv",
+      "ai_scores.svg"
+    ],
+    "note": "复用 14a.features；嫌疑分均值 11.3，启发式非可靠检测"
+  },
+  {
+    "step": "7",
+    "tool": "12-A 综合展厅",
+    "input": "前六步产物 → 5 件展品",
+    "output": [
+      "final_gallery.html",
+      "gallery_exhibits.json"
+    ],
+    "note": "复用 12a.build_html；把新闻分析全流程打包成可逛的展厅"
+  },
+  {
+    "step": "8",
+    "tool": "15-B 研究报告",
+    "input": "分类 30 条 + 文献库 8 条",
+    "output": [
+      "report.md",
+      "bib_check.csv"
+    ],
+    "note": "复用 15b.parse_bib 核对文献；生成综合报告，不编译 PDF"
+  }
+]

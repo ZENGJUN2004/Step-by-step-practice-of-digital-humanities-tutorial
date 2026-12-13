@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400" font-family="Microsoft YaHei, SimHei, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="400" y="28" text-anchor="middle" font-size="16" font-weight="bold" fill="#2c3e50">3-A · “明月”的意象搭配（互信息 Top-12）</text>
+<line x1="70.0" y1="330.0" x2="770.0" y2="330.0" stroke="#555" stroke-width="1.2"/>
+<line x1="70.0" y1="330.0" x2="70.0" y2="60.0" stroke="#555" stroke-width="1.2"/>
+<line x1="66.0" y1="330.0" x2="770.0" y2="330.0" stroke="#eee"/>
+<text x="62.0" y="334.0" text-anchor="end" font-size="10" fill="#666">0.00</text>
+<line x1="66.0" y1="276.0" x2="770.0" y2="276.0" stroke="#eee"/>
+<text x="62.0" y="280.0" text-anchor="end" font-size="10" fill="#666">1.70</text>
+<line x1="66.0" y1="222.0" x2="770.0" y2="222.0" stroke="#eee"/>
+<text x="62.0" y="226.0" text-anchor="end" font-size="10" fill="#666">3.39</text>
+<line x1="66.0" y1="168.0" x2="770.0" y2="168.0" stroke="#eee"/>
+<text x="62.0" y="172.0" text-anchor="end" font-size="10" fill="#666">5.09</text>
+<line x1="66.0" y1="114.0" x2="770.0" y2="114.0" stroke="#eee"/>
+<text x="62.0" y="118.0" text-anchor="end" font-size="10" fill="#666">6.79</text>
+<line x1="66.0" y1="60.0" x2="770.0" y2="60.0" stroke="#eee"/>
+<text x="62.0" y="64.0" text-anchor="end" font-size="10" fill="#666">8.48</text>
+<text x="420" y="364" text-anchor="middle" font-size="12" fill="#666">搭配词</text>
+<text x="14" y="195" font-size="12" fill="#666" transform="rotate(-90 14 195)">MI</text>
+<rect x="81.2" y="95.2" width="47.6" height="234.8" fill="#c0392b"/>
+<text x="105.0" y="91.2" text-anchor="middle" font-size="10" fill="#333">7.3773</text>
+<text x="105.0" y="346.0" text-anchor="middle" font-size="10" fill="#555" transform="rotate(30 105.0 346.0)">故乡</text>
+<rect x="151.2" y="127.0" width="47.6" height="203.0" fill="#2980b9"/>
+<text x="175.0" y="123.0" text-anchor="middle" font-size="10" fill="#333">6.3773</text>
+<text x="175.0" y="346.0" text-anchor="middle" font-size="10" fill="#555" transform="rotate(30 175.0 346.0)">月光</text>
+<rect x="221.2" y="127.0" width="47.6" height="203.0" fill="#27ae60"/>
+<text x="245.0" y="123.0" text-anchor="middle" font-size="10" fill="#333">6.3773</text>
+<text x="245.0" y="346.0" text-anchor="middle" font-size="10" fill="#555" transform="rotate(30 245.0 346.0)">黄河</text>
+<rect x="291.2" y="127.0" width="47.6" height="203.0" fill="#8e44ad"/>
+<text x="315.0" y="123.0" text-anchor="middle" font-size="10" fill="#333">6.3773</text>
+<text x="315.0" y="346.0" text-anchor="middle" font-size="10" fill="#555" transform="rotate(30 315.0 346.0)">白发</text>
+<rect x="361.2" y="127.0" width="47.6" height="203.0" fill="#d35400"/>
+<text x="385.0" y="123.0" text-anchor="middle" font-size="10" fill="#333">6.3773</text>
+<text x="385.0" y="346.0" text-anchor="middle" font-size="10" fill="#555" transform="rotate(30 385.0 346.0)">沙鸥</text>
+<rect x="431.2" y="127.0" width="47.6" height="203.0" fill="#16a085"/>
+<text x="455.0" y="123.0" text-anchor="middle" font-size="10" fill="#333">6.3773</text>
+<text x="455.0" y="346.0" text-anchor="middle" font-size="10" fill="#555" transform="rotate(30 455.0 346.0)">新雨</text>
+<rect x="501.2" y="127.0" width="47.6" height="203.0" fill="#2c3e50"/>
+<text x="525.0" y="123.0" text-anchor="middle" font-size="10" fill="#333">6.3773</text>
+<text x="525.0" y="346.0" text-anchor="middle" font-size="10" fill="#555" transform="rotate(30 525.0 346.0)">松间</text>
+<rect x="571.2" y="127.0" width="47.6" height="203.0" fill="#7f8c8d"/>
+<text x="595.0" y="123.0" text-anchor="middle" font-size="10" fill="#333">6.3773</text>
+<text x="595.0" y="346.0" text-anchor="middle" font-size="10" fill="#555" transform="rotate(30 595.0 346.0)">清泉</text>
+<rect x="641.2" y="127.0" width="47.6" height="203.0" fill="#f39c12"/>
+<text x="665.0" y="123.0" text-anchor="middle" font-size="10" fill="#333">6.3773</text>
+<text x="665.0" y="346.0" text-anchor="middle" font-size="10" fill="#555" transform="rotate(30 665.0 346.0)">红豆</text>
+<rect x="711.2" y="158.9" width="47.6" height="171.1" fill="#1abc9c"/>
+<text x="735.0" y="154.9" text-anchor="middle" font-size="10" fill="#333">5.3773</text>
+<text x="735.0" y="346.0" text-anchor="middle" font-size="10" fill="#555" transform="rotate(30 735.0 346.0)">空山</text>
+</svg>

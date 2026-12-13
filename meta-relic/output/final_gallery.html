@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>文物数字生命史 · 数字特展</title>
+<style>
+  body { margin:0; font-family:"Microsoft YaHei",sans-serif; background:#20242b; color:#eee; text-align:center; }
+  h1 { font-size:20px; padding:18px 0 6px; margin:0; }
+  p.tip { font-size:13px; color:#9aa4b2; margin:0 0 12px; }
+  #scene { width:900px; max-width:96vw; margin:0 auto; background:#2c313a; border-radius:12px; overflow:hidden; }
+  #panel { max-width:760px; margin:16px auto 40px; padding:16px 20px; background:#2c313a;
+            border-radius:10px; text-align:left; min-height:90px; }
+  #panel h2 { font-size:17px; margin:0 0 8px; color:#e6c07b; }
+  #panel p { font-size:14px; line-height:1.7; color:#c8ced8; margin:0; }
+  button { background:#3c4450; color:#eee; border:1px solid #5a6472; border-radius:6px;
+            padding:6px 14px; cursor:pointer; margin:0 4px; }
+  button:hover { background:#4a5563; }
+</style>
+</head>
+<body>
+<h1>文物数字生命史 · 数字特展</h1>
+<p class="tip">点击展品查看说明；用左右方向键切换视角。本页为离线 SVG 版本，不依赖 Three.js。</p>
+<div id="scene">
+<svg id="svg" viewBox="0 0 900 480" width="100%" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="480" fill="#2c313a"/>
+  <g id="world">
+    <polygon points="0,120 900,120 900,480 0,480" fill="#3a414c"/>
+    <polygon points="0,120 900,120 780,60 120,60" fill="#454d59"/>
+    <rect x="0" y="118" width="900" height="4" fill="#5a6472"/>
+    <line x1="0" y1="360" x2="900" y2="360" stroke="#222831" stroke-width="3"/>
+    
+<g class="exhibit" data-id="p" transform="translate(70,250)" style="cursor:pointer">
+  <rect x="-52" y="-72" width="104" height="144" rx="6" fill="#ffffff" stroke="#7fa9a0" stroke-width="3"/>
+  <circle cx="0" cy="-28" r="26" fill="#7fa9a0" opacity="0.75"/>
+  <rect x="-34" y="14" width="68" height="8" rx="4" fill="#7fa9a0"/>
+  <rect x="-24" y="30" width="48" height="6" rx="3" fill="#d0d0d0"/>
+  <text x="0" y="118" text-anchor="middle" font-size="12" fill="#444">多角度采集</text>
+</g>
+<g class="exhibit" data-id="m" transform="translate(220,250)" style="cursor:pointer">
+  <rect x="-52" y="-72" width="104" height="144" rx="6" fill="#ffffff" stroke="#c99a6a" stroke-width="3"/>
+  <circle cx="0" cy="-28" r="26" fill="#c99a6a" opacity="0.75"/>
+  <rect x="-34" y="14" width="68" height="8" rx="4" fill="#c99a6a"/>
+  <rect x="-24" y="30" width="48" height="6" rx="3" fill="#d0d0d0"/>
+  <text x="0" y="118" text-anchor="middle" font-size="12" fill="#444">陶片近似网格</text>
+</g>
+<g class="exhibit" data-id="t" transform="translate(370,250)" style="cursor:pointer">
+  <rect x="-52" y="-72" width="104" height="144" rx="6" fill="#ffffff" stroke="#8e9fbe" stroke-width="3"/>
+  <circle cx="0" cy="-28" r="26" fill="#8e9fbe" opacity="0.75"/>
+  <rect x="-34" y="14" width="68" height="8" rx="4" fill="#8e9fbe"/>
+  <rect x="-24" y="30" width="48" height="6" rx="3" fill="#d0d0d0"/>
+  <text x="0" y="118" text-anchor="middle" font-size="12" fill="#444">文物转台</text>
+</g>
+<g class="exhibit" data-id="s" transform="translate(520,250)" style="cursor:pointer">
+  <rect x="-52" y="-72" width="104" height="144" rx="6" fill="#ffffff" stroke="#b58fa8" stroke-width="3"/>
+  <circle cx="0" cy="-28" r="26" fill="#b58fa8" opacity="0.75"/>
+  <rect x="-34" y="14" width="68" height="8" rx="4" fill="#b58fa8"/>
+  <rect x="-24" y="30" width="48" height="6" rx="3" fill="#d0d0d0"/>
+  <text x="0" y="118" text-anchor="middle" font-size="12" fill="#444">风格归类</text>
+</g>
+<g class="exhibit" data-id="c" transform="translate(670,250)" style="cursor:pointer">
+  <rect x="-52" y="-72" width="104" height="144" rx="6" fill="#ffffff" stroke="#9aa0a6" stroke-width="3"/>
+  <circle cx="0" cy="-28" r="26" fill="#9aa0a6" opacity="0.75"/>
+  <rect x="-34" y="14" width="68" height="8" rx="4" fill="#9aa0a6"/>
+  <rect x="-24" y="30" width="48" height="6" rx="3" fill="#d0d0d0"/>
+  <text x="0" y="118" text-anchor="middle" font-size="12" fill="#444">策展说明</text>
+</g>
+  </g>
+</svg>
+</div>
+<p style="margin-top:12px">
+  <button id="left">← 上一视角</button>
+  <button id="right">下一视角 →</button>
+</p>
+<div id="panel"><h2>请点击一件展品</h2><p>展品说明会显示在这里。</p></div>
+<script>
+const exhibits = [{"id": "p", "title": "多角度采集", "era": "12-B 3D扫描", "color": "#7fa9a0", "desc": "12 个模拟采集视角组成接触表；这是扫描流程的示意，不是真实照片重建。"}, {"id": "m", "title": "陶片近似网格", "era": "12-B 网格", "color": "#c99a6a", "desc": "由极坐标公式生成 80 顶点 / 64 面的 OBJ 网格，用于说明几何重建的数据结构。"}, {"id": "t", "title": "文物转台", "era": "9-B 转台", "color": "#8e9fbe", "desc": "程序化陶罐的 360° 旋转展示，12 帧内联播放；网格由 9-B 的母线旋转函数生成。"}, {"id": "s", "title": "风格归类", "era": "9-A 风格聚类", "color": "#b58fa8", "desc": "对程序生成的色彩样本提特征并做 KMeans 聚类，演示如何用无监督方法辅助风格归类。"}, {"id": "c", "title": "策展说明", "era": "12-A 策展", "color": "#9aa0a6", "desc": "本特展由纯 HTML + SVG 生成，所有展品来自前几步的真实产物，无外部依赖。"}];
+const world = document.getElementById('world');
+const panel = document.getElementById('panel');
+let view = 0;
+const views = [0, -60, -120];
+function render() {
+  world.setAttribute('transform', 'translate(' + views[view] + ',0)');
+}
+document.querySelectorAll('.exhibit').forEach(el => {
+  el.addEventListener('click', () => {
+    const e = exhibits.find(x => x.id === el.dataset.id);
+    panel.innerHTML = '<h2>' + e.title + ' · ' + e.era + '</h2><p>' + e.desc + '</p>';
+    document.querySelectorAll('.exhibit rect').forEach(r => r.setAttribute('stroke-width','3'));
+    el.querySelector('rect').setAttribute('stroke-width','6');
+  });
+});
+document.getElementById('left').onclick = () => { view = (view + views.length - 1) % views.length; render(); };
+document.getElementById('right').onclick = () => { view = (view + 1) % views.length; render(); };
+document.addEventListener('keydown', e => {
+  if (e.key === 'ArrowLeft') document.getElementById('left').click();
+  if (e.key === 'ArrowRight') document.getElementById('right').click();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+source,target,weight
+Miles Davis,John Coltrane,10
+Miles Davis,Horace Silver,6
+Miles Davis,Herb Ellis,4
+John Coltrane,Thelonious Monk,7
+John Coltrane,Kenny Burrell,5
+Thelonious Monk,Herbie Hancock,9
+Thelonious Monk,Coleman Hawkins,4
+Herbie Hancock,Wayne Shorter,8
+Herbie Hancock,Chick Corea,6
+Wayne Shorter,Chick Corea,5
+Chick Corea,Ron Carter,4
+Ron Carter,Jackie McLean,5
+Jackie McLean,Benny Golson,3
+Benny Golson,Art Blakey,6
+Art Blakey,Max Roach,7
+Max Roach,Dizzy Gillespie,5
+Dizzy Gillespie,Charlie Parker,9
+Charlie Parker,Count Basie,4
+Count Basie,Benny Goodman,3
+Benny Goodman,Humphrey Lyttle,2

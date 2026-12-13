@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>传媒事件全链条 · 数字展</title>
+<style>
+  body { margin:0; font-family:"Microsoft YaHei",sans-serif; background:#20242b; color:#eee; text-align:center; }
+  h1 { font-size:20px; padding:18px 0 6px; margin:0; }
+  p.tip { font-size:13px; color:#9aa4b2; margin:0 0 12px; }
+  #scene { width:900px; max-width:96vw; margin:0 auto; background:#2c313a; border-radius:12px; overflow:hidden; }
+  #panel { max-width:760px; margin:16px auto 40px; padding:16px 20px; background:#2c313a;
+            border-radius:10px; text-align:left; min-height:90px; }
+  #panel h2 { font-size:17px; margin:0 0 8px; color:#e6c07b; }
+  #panel p { font-size:14px; line-height:1.7; color:#c8ced8; margin:0; }
+  button { background:#3c4450; color:#eee; border:1px solid #5a6472; border-radius:6px;
+            padding:6px 14px; cursor:pointer; margin:0 4px; }
+  button:hover { background:#4a5563; }
+</style>
+</head>
+<body>
+<h1>传媒事件全链条 · 数字展</h1>
+<p class="tip">点击展品查看说明；用左右方向键切换视角。本页为离线 SVG 版本，不依赖 Three.js。</p>
+<div id="scene">
+<svg id="svg" viewBox="0 0 900 480" width="100%" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="480" fill="#2c313a"/>
+  <g id="world">
+    <polygon points="0,120 900,120 900,480 0,480" fill="#3a414c"/>
+    <polygon points="0,120 900,120 780,60 120,60" fill="#454d59"/>
+    <rect x="0" y="118" width="900" height="4" fill="#5a6472"/>
+    <line x1="0" y1="360" x2="900" y2="360" stroke="#222831" stroke-width="3"/>
+    
+<g class="exhibit" data-id="d" transform="translate(70,250)" style="cursor:pointer">
+  <rect x="-52" y="-72" width="104" height="144" rx="6" fill="#ffffff" stroke="#c0392b" stroke-width="3"/>
+  <circle cx="0" cy="-28" r="26" fill="#c0392b" opacity="0.75"/>
+  <rect x="-34" y="14" width="68" height="8" rx="4" fill="#c0392b"/>
+  <rect x="-24" y="30" width="48" height="6" rx="3" fill="#d0d0d0"/>
+  <text x="0" y="118" text-anchor="middle" font-size="12" fill="#444">新闻时间线</text>
+</g>
+<g class="exhibit" data-id="c" transform="translate(220,250)" style="cursor:pointer">
+  <rect x="-52" y="-72" width="104" height="144" rx="6" fill="#ffffff" stroke="#2980b9" stroke-width="3"/>
+  <circle cx="0" cy="-28" r="26" fill="#2980b9" opacity="0.75"/>
+  <rect x="-34" y="14" width="68" height="8" rx="4" fill="#2980b9"/>
+  <rect x="-24" y="30" width="48" height="6" rx="3" fill="#d0d0d0"/>
+  <text x="0" y="118" text-anchor="middle" font-size="12" fill="#444">五类新闻</text>
+</g>
+<g class="exhibit" data-id="e" transform="translate(370,250)" style="cursor:pointer">
+  <rect x="-52" y="-72" width="104" height="144" rx="6" fill="#ffffff" stroke="#8e44ad" stroke-width="3"/>
+  <circle cx="0" cy="-28" r="26" fill="#8e44ad" opacity="0.75"/>
+  <rect x="-34" y="14" width="68" height="8" rx="4" fill="#8e44ad"/>
+  <rect x="-24" y="30" width="48" height="6" rx="3" fill="#d0d0d0"/>
+  <text x="0" y="118" text-anchor="middle" font-size="12" fill="#444">实体关联图</text>
+</g>
+<g class="exhibit" data-id="b" transform="translate(520,250)" style="cursor:pointer">
+  <rect x="-52" y="-72" width="104" height="144" rx="6" fill="#ffffff" stroke="#27ae60" stroke-width="3"/>
+  <circle cx="0" cy="-28" r="26" fill="#27ae60" opacity="0.75"/>
+  <rect x="-34" y="14" width="68" height="8" rx="4" fill="#27ae60"/>
+  <rect x="-24" y="30" width="48" height="6" rx="3" fill="#d0d0d0"/>
+  <text x="0" y="118" text-anchor="middle" font-size="12" fill="#444">兴趣窄化</text>
+</g>
+<g class="exhibit" data-id="a" transform="translate(670,250)" style="cursor:pointer">
+  <rect x="-52" y="-72" width="104" height="144" rx="6" fill="#ffffff" stroke="#d35400" stroke-width="3"/>
+  <circle cx="0" cy="-28" r="26" fill="#d35400" opacity="0.75"/>
+  <rect x="-34" y="14" width="68" height="8" rx="4" fill="#d35400"/>
+  <rect x="-24" y="30" width="48" height="6" rx="3" fill="#d0d0d0"/>
+  <text x="0" y="118" text-anchor="middle" font-size="12" fill="#444">文本嫌疑分</text>
+</g>
+  </g>
+</svg>
+</div>
+<p style="margin-top:12px">
+  <button id="left">← 上一视角</button>
+  <button id="right">下一视角 →</button>
+</p>
+<div id="panel"><h2>请点击一件展品</h2><p>展品说明会显示在这里。</p></div>
+<script>
+const exhibits = [{"id": "d", "title": "新闻时间线", "era": "8-A 采集", "color": "#c0392b", "desc": "离线样例新闻按日统计，展示采集的时间分布。与在线 RSS 是同一数据契约。"}, {"id": "c", "title": "五类新闻", "era": "8-B 分类", "color": "#2980b9", "desc": "关键词规则把新闻分为五类：政治 6、经济 6、文化 6、体育 6、科技 6；每类附提取式摘要。"}, {"id": "e", "title": "实体关联图", "era": "10-B + 6-A", "color": "#8e44ad", "desc": "从标题抽取实体并用 6-A 力导向排成关联图，共 7 个实体提及。"}, {"id": "b", "title": "兴趣窄化", "era": "11-B 茧房", "color": "#27ae60", "desc": "按周统计类别分布，用香农熵与首位占比观察兴趣集中趋势；窄化部分是教学模拟。"}, {"id": "a", "title": "文本嫌疑分", "era": "14-A 检测", "color": "#d35400", "desc": "对新闻标题计算句长、多样性与套语密度特征，得到 AI 嫌疑分；启发式演示，非可靠检测。"}];
+const world = document.getElementById('world');
+const panel = document.getElementById('panel');
+let view = 0;
+const views = [0, -60, -120];
+function render() {
+  world.setAttribute('transform', 'translate(' + views[view] + ',0)');
+}
+document.querySelectorAll('.exhibit').forEach(el => {
+  el.addEventListener('click', () => {
+    const e = exhibits.find(x => x.id === el.dataset.id);
+    panel.innerHTML = '<h2>' + e.title + ' · ' + e.era + '</h2><p>' + e.desc + '</p>';
+    document.querySelectorAll('.exhibit rect').forEach(r => r.setAttribute('stroke-width','3'));
+    el.querySelector('rect').setAttribute('stroke-width','6');
+  });
+});
+document.getElementById('left').onclick = () => { view = (view + views.length - 1) % views.length; render(); };
+document.getElementById('right').onclick = () => { view = (view + 1) % views.length; render(); };
+document.addEventListener('keydown', e => {
+  if (e.key === 'ArrowLeft') document.getElementById('left').click();
+  if (e.key === 'ArrowRight') document.getElementById('right').click();
+});
+</script>
+</body>
+</html>

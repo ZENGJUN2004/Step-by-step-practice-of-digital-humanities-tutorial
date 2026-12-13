@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="620" viewBox="0 0 620 620" font-family="Microsoft YaHei, SimHei, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="310" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="#2c3e50">主题聚类雷达图（各簇 Top-6 词）</text>
+<polygon points="300.0,190.0 320.8,192.2 340.7,198.6 358.8,209.1 374.3,223.1 386.6,240.0 395.1,259.1 399.5,279.5 399.5,300.5 395.1,320.9 386.6,340.0 374.3,356.9 358.8,370.9 340.7,381.4 320.8,387.8 300.0,390.0 279.2,387.8 259.3,381.4 241.2,370.9 225.7,356.9 213.4,340.0 204.9,320.9 200.5,300.5 200.5,279.5 204.9,259.1 213.4,240.0 225.7,223.1 241.2,209.1 259.3,198.6 279.2,192.2" fill="none" stroke="#ddd"/>
+<polygon points="300.0,90.0 341.6,94.4 381.3,107.3 417.6,128.2 448.6,156.2 473.2,190.0 490.2,228.2 498.9,269.1 498.9,310.9 490.2,351.8 473.2,390.0 448.6,423.8 417.6,451.8 381.3,472.7 341.6,485.6 300.0,490.0 258.4,485.6 218.7,472.7 182.4,451.8 151.4,423.8 126.8,390.0 109.8,351.8 101.1,310.9 101.1,269.1 109.8,228.2 126.8,190.0 151.4,156.2 182.4,128.2 218.7,107.3 258.4,94.4" fill="none" stroke="#ddd"/>
+<line x1="300" y1="290" x2="300.0" y2="90.0" stroke="#eee"/>
+<text x="300.0" y="70.0" text-anchor="middle" font-size="10" fill="#555">孤独</text>
+<line x1="300" y1="290" x2="341.6" y2="94.4" stroke="#eee"/>
+<text x="345.7" y="74.8" text-anchor="middle" font-size="10" fill="#555">自由</text>
+<line x1="300" y1="290" x2="381.3" y2="107.3" stroke="#eee"/>
+<text x="389.5" y="89.0" text-anchor="middle" font-size="10" fill="#555">渴望</text>
+<line x1="300" y1="290" x2="417.6" y2="128.2" stroke="#eee"/>
+<text x="429.3" y="112.0" text-anchor="middle" font-size="10" fill="#555">黑暗</text>
+<line x1="300" y1="290" x2="448.6" y2="156.2" stroke="#eee"/>
+<text x="463.5" y="142.8" text-anchor="middle" font-size="10" fill="#555">自己</text>
+<line x1="300" y1="290" x2="473.2" y2="190.0" stroke="#eee"/>
+<text x="490.5" y="180.0" text-anchor="middle" font-size="10" fill="#555">行走</text>
+<line x1="300" y1="290" x2="490.2" y2="228.2" stroke="#eee"/>
+<text x="509.2" y="222.0" text-anchor="middle" font-size="10" fill="#555">梦见</text>
+<line x1="300" y1="290" x2="498.9" y2="269.1" stroke="#eee"/>
+<text x="518.8" y="267.0" text-anchor="middle" font-size="10" fill="#555">阳光</text>
+<line x1="300" y1="290" x2="498.9" y2="310.9" stroke="#eee"/>
+<text x="518.8" y="313.0" text-anchor="middle" font-size="10" fill="#555">呼吸</text>
+<line x1="300" y1="290" x2="490.2" y2="351.8" stroke="#eee"/>
+<text x="509.2" y="358.0" text-anchor="middle" font-size="10" fill="#555">抬头</text>
+<line x1="300" y1="290" x2="473.2" y2="390.0" stroke="#eee"/>
+<text x="490.5" y="400.0" text-anchor="middle" font-size="10" fill="#555">走进</text>
+<line x1="300" y1="290" x2="448.6" y2="423.8" stroke="#eee"/>
+<text x="463.5" y="437.2" text-anchor="middle" font-size="10" fill="#555">世界</text>
+<line x1="300" y1="290" x2="417.6" y2="451.8" stroke="#eee"/>
+<text x="429.3" y="468.0" text-anchor="middle" font-size="10" fill="#555">永恒</text>
+<line x1="300" y1="290" x2="381.3" y2="472.7" stroke="#eee"/>
+<text x="389.5" y="491.0" text-anchor="middle" font-size="10" fill="#555">看见</text>
+<line x1="300" y1="290" x2="341.6" y2="485.6" stroke="#eee"/>
+<text x="345.7" y="505.2" text-anchor="middle" font-size="10" fill="#555">相信</text>
+<line x1="300" y1="290" x2="300.0" y2="490.0" stroke="#eee"/>
+<text x="300.0" y="510.0" text-anchor="middle" font-size="10" fill="#555">古老</text>
+<line x1="300" y1="290" x2="258.4" y2="485.6" stroke="#eee"/>
+<text x="254.3" y="505.2" text-anchor="middle" font-size="10" fill="#555">如果</text>
+<line x1="300" y1="290" x2="218.7" y2="472.7" stroke="#eee"/>
+<text x="210.5" y="491.0" text-anchor="middle" font-size="10" fill="#555">记忆</text>
+<line x1="300" y1="290" x2="182.4" y2="451.8" stroke="#eee"/>
+<text x="170.7" y="468.0" text-anchor="middle" font-size="10" fill="#555">透明</text>
+<line x1="300" y1="290" x2="151.4" y2="423.8" stroke="#eee"/>
+<text x="136.5" y="437.2" text-anchor="middle" font-size="10" fill="#555">感受</text>
+<line x1="300" y1="290" x2="126.8" y2="390.0" stroke="#eee"/>
+<text x="109.5" y="400.0" text-anchor="middle" font-size="10" fill="#555">泥土</text>
+<line x1="300" y1="290" x2="109.8" y2="351.8" stroke="#eee"/>
+<text x="90.8" y="358.0" text-anchor="middle" font-size="10" fill="#555">眼睛</text>
+<line x1="300" y1="290" x2="101.1" y2="310.9" stroke="#eee"/>
+<text x="81.2" y="313.0" text-anchor="middle" font-size="10" fill="#555">叶子</text>
+<line x1="300" y1="290" x2="101.1" y2="269.1" stroke="#eee"/>
+<text x="81.2" y="267.0" text-anchor="middle" font-size="10" fill="#555">天空</text>
+<line x1="300" y1="290" x2="109.8" y2="228.2" stroke="#eee"/>
+<text x="90.8" y="222.0" text-anchor="middle" font-size="10" fill="#555">白色</text>
+<line x1="300" y1="290" x2="126.8" y2="190.0" stroke="#eee"/>
+<text x="109.5" y="180.0" text-anchor="middle" font-size="10" fill="#555">沉默</text>
+<line x1="300" y1="290" x2="151.4" y2="156.2" stroke="#eee"/>
+<text x="136.5" y="142.8" text-anchor="middle" font-size="10" fill="#555">脚印</text>
+<line x1="300" y1="290" x2="182.4" y2="128.2" stroke="#eee"/>
+<text x="170.7" y="112.0" text-anchor="middle" font-size="10" fill="#555">寂静</text>
+<line x1="300" y1="290" x2="218.7" y2="107.3" stroke="#eee"/>
+<text x="210.5" y="89.0" text-anchor="middle" font-size="10" fill="#555">灰色</text>
+<line x1="300" y1="290" x2="258.4" y2="94.4" stroke="#eee"/>
+<text x="254.3" y="74.8" text-anchor="middle" font-size="10" fill="#555">黑色</text>
+<polygon points="300.0,90.0 341.6,94.4 381.3,107.3 417.6,128.2 448.6,156.2 473.2,190.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,90.0" fill="#c0392b" fill-opacity="0.12" stroke="#c0392b" stroke-width="2"/>
+<rect x="30" y="600" width="10" height="10" fill="#c0392b"/>
+<text x="44" y="609" font-size="11" fill="#444">簇1</text>
+<polygon points="300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 490.2,228.2 498.9,269.1 498.9,310.9 490.2,351.8 473.2,390.0 448.6,423.8 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0" fill="#2980b9" fill-opacity="0.12" stroke="#2980b9" stroke-width="2"/>
+<rect x="140" y="600" width="10" height="10" fill="#2980b9"/>
+<text x="154" y="609" font-size="11" fill="#444">簇2</text>
+<polygon points="300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 417.6,451.8 381.3,472.7 341.6,485.6 300.0,490.0 258.4,485.6 218.7,472.7 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0" fill="#27ae60" fill-opacity="0.12" stroke="#27ae60" stroke-width="2"/>
+<rect x="250" y="600" width="10" height="10" fill="#27ae60"/>
+<text x="264" y="609" font-size="11" fill="#444">簇3</text>
+<polygon points="300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 182.4,451.8 151.4,423.8 126.8,390.0 109.8,351.8 101.1,310.9 101.1,269.1 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0" fill="#8e44ad" fill-opacity="0.12" stroke="#8e44ad" stroke-width="2"/>
+<rect x="360" y="600" width="10" height="10" fill="#8e44ad"/>
+<text x="374" y="609" font-size="11" fill="#444">簇4</text>
+<polygon points="300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 300.0,290.0 109.8,228.2 126.8,190.0 151.4,156.2 182.4,128.2 218.7,107.3 258.4,94.4 300.0,290.0" fill="#d35400" fill-opacity="0.12" stroke="#d35400" stroke-width="2"/>
+<rect x="470" y="600" width="10" height="10" fill="#d35400"/>
+<text x="484" y="609" font-size="11" fill="#444">簇5</text>
+</svg>

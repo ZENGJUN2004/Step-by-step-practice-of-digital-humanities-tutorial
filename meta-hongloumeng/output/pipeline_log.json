@@ -1,0 +1,64 @@
+[
+  {
+    "step": "1",
+    "tool": "2-A 文本挖掘",
+    "input": "语料 80 回 / 7680 token",
+    "output": [
+      "word_top50.csv",
+      "feature_drift.csv",
+      "word_freq.svg",
+      "drift.svg"
+    ],
+    "note": "复用 2a.tokenize / tfidf_drift；输出 tokens 供步骤 3 使用"
+  },
+  {
+    "step": "2",
+    "tool": "2-B 对话网络",
+    "input": "2-B 人物表 18 人 / 关系 18 条",
+    "output": [
+      "character_degree.csv",
+      "dialog_network.svg"
+    ],
+    "note": "复用 2b.CHARS / DIALOGS；Top-1 人物喂给步骤 3，度数喂给步骤 5"
+  },
+  {
+    "step": "3",
+    "tool": "3-A 搭配词",
+    "input": "2-A tokens + 2-B 关键词“贾宝玉”",
+    "output": [
+      "collocation.csv",
+      "collocation.svg"
+    ],
+    "note": "复用 3a.collocations；关键词由步骤 2 度数排名决定"
+  },
+  {
+    "step": "4",
+    "tool": "4-B 情感曲线",
+    "input": "语料 80 回（词典按红楼梦用词扩充）",
+    "output": [
+      "sentiment.csv",
+      "sentiment_curve.svg"
+    ],
+    "note": "复用 4b.score_text；逐回切分复用 2a.split_chapters"
+  },
+  {
+    "step": "5",
+    "tool": "6-A 知识图谱",
+    "input": "2-B 人物关系 18 条 + 度数权重",
+    "output": [
+      "character_graph.html",
+      "character_degrees_full.csv"
+    ],
+    "note": "复用 6a.layout 力导向布局；节点权重来自步骤 2"
+  },
+  {
+    "step": "6",
+    "tool": "12-A 虚拟展厅",
+    "input": "前五步产物 → 5 件展品",
+    "output": [
+      "final_gallery.html",
+      "exhibits.json"
+    ],
+    "note": "复用 12a.build_html；把综合项目打包成可逛的展厅"
+  }
+]

@@ -1,0 +1,53 @@
+[
+  {
+    "step": "1",
+    "tool": "12-B 3D 扫描",
+    "input": "12 个采集视角",
+    "output": [
+      "scan_contact_sheet.svg",
+      "fragment_mesh.obj"
+    ],
+    "note": "复用 12b.photo_svg / contact_sheet / fragment_obj；80 顶点 / 64 面，程序化非重建"
+  },
+  {
+    "step": "2",
+    "tool": "9-B 文物转台",
+    "input": "程序化网格 240 顶点 / 216 面 → 12 帧",
+    "output": [
+      "relic_mesh.obj",
+      "relic_turntable.html"
+    ],
+    "note": "复用 9b.write_obj / frame_svg；旋转帧内联，播放不依赖路径"
+  },
+  {
+    "step": "3",
+    "tool": "9-A 风格聚类",
+    "input": "20 个色彩样本 / 4 种风格",
+    "output": [
+      "relic_style_cluster.csv",
+      "style_evaluation.csv",
+      "style_scatter.svg"
+    ],
+    "note": "复用 9a.make_image / features / zscore；置换后准确率 20/20"
+  },
+  {
+    "step": "4",
+    "tool": "12-A 虚拟展厅",
+    "input": "前几步产物 → 5 件展品",
+    "output": [
+      "final_gallery.html",
+      "exhibit_plan.json"
+    ],
+    "note": "复用 12a.build_html；把综合项目打包成可逛的数字特展"
+  },
+  {
+    "step": "5",
+    "tool": "15-B 数字图录",
+    "input": "8 条参考文献",
+    "output": [
+      "catalog.html",
+      "catalog_bib.csv"
+    ],
+    "note": "复用 15b.parse_bib 核对文献；生成数字图录，不编译 PDF"
+  }
+]
