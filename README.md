@@ -8,10 +8,10 @@
 <div align="center">
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue)](https://www.python.org/downloads/)
-[![Status](https://img.shields.io/badge/Status-Complete-brightgreen)](#完成状态)
-[![Practices](https://img.shields.io/badge/Practices-27-orange)](#各章练习详表)
-[![Meta](https://img.shields.io/badge/Meta%20Projects-4-purple)](#四、综合项目)
-[![Offline](https://img.shields.io/badge/Offline-Ready-important)](#离线化策略)
+[![Status](https://img.shields.io/badge/Status-Complete-brightgreen)](#status)
+[![Practices](https://img.shields.io/badge/Practices-27-orange)](#chapters)
+[![Meta](https://img.shields.io/badge/Meta%20Projects-4-purple)](#meta-projects)
+[![Offline](https://img.shields.io/badge/Offline-Ready-important)](#offline)
 
 **仓库地址**：`https://github.com/ZENGJUN2004/Step-by-step-practice-of-digital-humanities-tutorial`
 
@@ -21,41 +21,42 @@
 
 ## 目录
 
-- [一、项目定位与设计理念](#一项目定位与设计理念)
-- [二、快速开始](#二快速开始)
-- [三、各章练习详表](#三各章练习详表)
-  - [第 2 章 · 文本挖掘与网络化](#第-2-章--文本挖掘与网络化)
-  - [第 3 章 · 语料库与语言学分析](#第-3-章--语料库与语言学分析)
-  - [第 4 章 · 文学量化](#第-4-章--文学量化)
-  - [第 5 章 · 地理人文](#第-5-章--地理人文)
-  - [第 6 章 · 哲学知识图谱](#第-6-章--哲学知识图谱)
-  - [第 7 章 · 音乐人文](#第-7-章--音乐人文)
-  - [第 8 章 · 新闻传播分析](#第-8-章--新闻传播分析)
-  - [第 9 章 · 艺术风格与三维重建](#第-9-章--艺术风格与三维重建)
-  - [第 10 章 · 历史人物与史料 NER](#第-10-章--历史人物与史料-ner)
-  - [第 11 章 · 推荐系统与信息茧房](#第-11-章--推荐系统与信息茧房)
-  - [第 12 章 · 元宇宙虚拟展厅](#第-12-章--元宇宙虚拟展厅)
-  - [第 13 章 · LLM 辅助文艺创作](#第-13-章--llm-辅助文艺创作)
-  - [第 14 章 · AI 检测与隐私审查](#第-14-章--ai-检测与隐私审查)
-  - [第 15 章 · LaTeX 排版与 BibTeX](#第-15-章--latex-排版与-bibtex)
-- [四、综合项目](#四综合项目)
-  - [综合项目一 · 《红楼梦》数字人文全景档案](#综合项目一--红楼梦数字人文全景档案)
-  - [综合项目二 · 唐代诗人数字行旅](#综合项目二--唐代诗人数字行旅)
-  - [综合项目三 · 新闻舆情全链条分析](#综合项目三--新闻舆情全链条分析)
-  - [综合项目四 · 文物数字生命史](#综合项目四--文物数字生命史)
-- [五、交互式学习平台](#五交互式学习平台)
-- [六、目录编号与教材章节的对应关系](#六目录编号与教材章节的对应关系)
-- [七、通用评分量表（Rubric）](#七通用评分量表rubric)
-- [八、完成状态](#八完成状态)
-- [九、运行验证命令全集](#九运行验证命令全集)
-- [十、离线化策略](#十离线化策略)
-- [十一、实现顺序建议](#十一实现顺序建议)
-- [十二、目录结构总览](#十二目录结构总览)
-- [十三、数据来源与授权说明](#十三数据来源与授权说明)
-- [十四、License](#十四license)
+- [一、项目定位与设计理念](#design-principles)
+- [二、快速开始](#quick-start)
+- [三、各章练习详表](#chapters)
+  - [第 2 章 · 文本挖掘与网络化](#ch2)
+  - [第 3 章 · 语料库与语言学分析](#ch3)
+  - [第 4 章 · 文学量化](#ch4)
+  - [第 5 章 · 地理人文](#ch5)
+  - [第 6 章 · 哲学知识图谱](#ch6)
+  - [第 7 章 · 音乐人文](#ch7)
+  - [第 8 章 · 新闻传播分析](#ch8)
+  - [第 9 章 · 艺术风格与三维重建](#ch9)
+  - [第 10 章 · 历史人物与史料 NER](#ch10)
+  - [第 11 章 · 推荐系统与信息茧房](#ch11)
+  - [第 12 章 · 元宇宙虚拟展厅](#ch12)
+  - [第 13 章 · LLM 辅助文艺创作](#ch13)
+  - [第 14 章 · AI 检测与隐私审查](#ch14)
+  - [第 15 章 · LaTeX 排版与 BibTeX](#ch15)
+- [四、综合项目](#meta-projects)
+  - [综合项目一 · 《红楼梦》数字人文全景档案](#meta-hongloumeng)
+  - [综合项目二 · 唐代诗人数字行旅](#meta-poet)
+  - [综合项目三 · 新闻舆情全链条分析](#meta-news)
+  - [综合项目四 · 文物数字生命史](#meta-relic)
+- [五、交互式学习平台](#platform)
+- [六、目录编号与教材章节的对应关系](#mapping)
+- [七、通用评分量表（Rubric）](#rubric)
+- [八、完成状态](#status)
+- [九、运行验证命令全集](#run-commands)
+- [十、离线化策略](#offline)
+- [十一、实现顺序建议](#order)
+- [十二、目录结构总览](#structure)
+- [十三、数据来源与授权说明](#data-source)
+- [十四、License](#license)
 
 ---
 
+<a id="design-principles"></a>
 ## 一、项目定位与设计理念
 
 ### 为什么做这个项目？
@@ -83,6 +84,7 @@
 
 ---
 
+<a id="quick-start"></a>
 ## 二、快速开始
 
 ```bash
@@ -118,8 +120,10 @@ pip install -r common/requirements.txt
 
 ---
 
+<a id="chapters"></a>
 ## 三、各章练习详表
 
+<a id="ch2"></a>
 ### 第 2 章 · 文本挖掘与网络化
 
 **对应教材内容**：第 15 章第二节"数字人文研究新范式的基本特征"、第 3 章"可视化分析技术"
@@ -146,6 +150,7 @@ pip install -r common/requirements.txt
 
 ---
 
+<a id="ch3"></a>
 ### 第 3 章 · 语料库与语言学分析
 
 **对应教材内容**：第 7 章"数字人文与语言"
@@ -170,6 +175,7 @@ pip install -r common/requirements.txt
 
 ---
 
+<a id="ch4"></a>
 ### 第 4 章 · 文学量化
 
 **对应教材内容**：第 8 章"数字人文与文学"
@@ -195,6 +201,7 @@ pip install -r common/requirements.txt
 
 ---
 
+<a id="ch5"></a>
 ### 第 5 章 · 地理人文
 
 **对应教材内容**：第 10 章第三节"历史地理分析"
@@ -217,6 +224,7 @@ pip install -r common/requirements.txt
 
 ---
 
+<a id="ch6"></a>
 ### 第 6 章 · 哲学知识图谱
 
 **对应教材内容**：第 1 章"数字人文发展概况"（教材无独立哲学章，知识图谱作为方法练习）
@@ -233,6 +241,7 @@ pip install -r common/requirements.txt
 
 ---
 
+<a id="ch7"></a>
 ### 第 7 章 · 音乐人文
 
 **对应教材内容**：第 13 章第二节"AI 生成音乐"
@@ -260,6 +269,7 @@ pip install -r common/requirements.txt
 
 ---
 
+<a id="ch8"></a>
 ### 第 8 章 · 新闻传播分析
 
 **对应教材内容**：第 11 章"数字人文与传播"、第 14 章第三节"数字出版的现实挑战"
@@ -284,6 +294,7 @@ pip install -r common/requirements.txt
 
 ---
 
+<a id="ch9"></a>
 ### 第 9 章 · 艺术风格与三维重建
 
 **对应教材内容**：第 9 章"数字人文与艺术"
@@ -309,6 +320,7 @@ pip install -r common/requirements.txt
 
 ---
 
+<a id="ch10"></a>
 ### 第 10 章 · 历史人物与史料 NER
 
 **对应教材内容**：第 10 章"数字人文与历史研究"
@@ -335,6 +347,7 @@ pip install -r common/requirements.txt
 
 ---
 
+<a id="ch11"></a>
 ### 第 11 章 · 推荐系统与信息茧房
 
 **对应教材内容**：第 11 章第二节"个性化推荐算法"
@@ -359,6 +372,7 @@ pip install -r common/requirements.txt
 
 ---
 
+<a id="ch12"></a>
 ### 第 12 章 · 元宇宙虚拟展厅
 
 **对应教材内容**：第 12 章"数字人文与'元宇宙'想象"
@@ -382,6 +396,7 @@ pip install -r common/requirements.txt
 
 ---
 
+<a id="ch13"></a>
 ### 第 13 章 · LLM 辅助文艺创作
 
 **对应教材内容**：第 13 章"数字人文与文艺创作"
@@ -406,6 +421,7 @@ pip install -r common/requirements.txt
 
 ---
 
+<a id="ch14"></a>
 ### 第 14 章 · AI 检测与隐私审查
 
 **对应教材内容**：第 14 章"数字人文的伦理问题"
@@ -432,6 +448,7 @@ pip install -r common/requirements.txt
 
 ---
 
+<a id="ch15"></a>
 ### 第 15 章 · LaTeX 排版与 BibTeX
 
 **对应教材内容**：第 14 章第三节"数字出版的现实挑战"、第 15 章"数字人文的未来展望"
@@ -455,10 +472,12 @@ pip install -r common/requirements.txt
 
 ---
 
+<a id="meta-projects"></a>
 ## 四、综合项目
 
 综合项目把多个章节的算法抽出来串成端到端数据流，从原始数据到可交互展厅 + 研究报告，体现数字人文"工具组合完成大项目"的核心逻辑。
 
+<a id="meta-hongloumeng"></a>
 ### 综合项目一 · 《红楼梦》数字人文全景档案
 
 **目录**：`meta-hongloumeng/` · **数据流**：6 步
@@ -481,6 +500,7 @@ pip install -r common/requirements.txt
 - `output/metrics.json`（各阶段指标）
 - `output/pipeline_log.json`（运行日志）
 
+<a id="meta-poet"></a>
 ### 综合项目二 · 唐代诗人数字行旅
 
 **目录**：`meta-poet/` · **数据流**：6 步
@@ -495,6 +515,7 @@ pip install -r common/requirements.txt
   → [报告]     report.md
 ```
 
+<a id="meta-news"></a>
 ### 综合项目三 · 新闻舆情全链条分析
 
 **目录**：`meta-news/` · **数据流**：8 步（最长）
@@ -511,6 +532,7 @@ pip install -r common/requirements.txt
   → [报告]     report.md（含 BibTeX 检查）
 ```
 
+<a id="meta-relic"></a>
 ### 综合项目四 · 文物数字生命史
 
 **目录**：`meta-relic/` · **数据流**：5 步
@@ -526,6 +548,7 @@ pip install -r common/requirements.txt
 
 ---
 
+<a id="platform"></a>
 ## 五、交互式学习平台
 
 **入口**：双击 `platform/index.html`（无需服务器、无需联网、无需 npm install）
@@ -559,6 +582,7 @@ python platform/build_manifest.py
 
 ---
 
+<a id="mapping"></a>
 ## 六、目录编号与教材章节的对应关系
 
 练习编号沿用设计方案的 2–15 编号，**不等于**教材章号。
@@ -584,6 +608,7 @@ python platform/build_manifest.py
 
 ---
 
+<a id="rubric"></a>
 ## 七、通用评分量表（Rubric）
 
 适用于全部练习项目，满分 100 分，五维打分：
@@ -612,6 +637,7 @@ python platform/build_manifest.py
 
 ---
 
+<a id="status"></a>
 ## 八、完成状态
 
 | 类别 | 数量 | 状态 |
@@ -628,6 +654,7 @@ python platform/build_manifest.py
 
 ---
 
+<a id="run-commands"></a>
 ## 九、运行验证命令全集
 
 以下命令已在当前环境全部 PASS：
@@ -685,6 +712,7 @@ meta-*/output/final_gallery.html          # 综合展厅（4 个）
 
 ---
 
+<a id="offline"></a>
 ## 十、离线化策略
 
 所有 HTML 产出物**不请求任何 CDN 或地图瓦片**：
@@ -702,6 +730,7 @@ meta-*/output/final_gallery.html          # 综合展厅（4 个）
 
 ---
 
+<a id="order"></a>
 ## 十一、实现顺序建议
 
 按依赖复杂度和学习曲线排序：
@@ -715,6 +744,7 @@ meta-*/output/final_gallery.html          # 综合展厅（4 个）
 
 ---
 
+<a id="structure"></a>
 ## 十二、目录结构总览
 
 ```
@@ -770,6 +800,7 @@ meta-*/output/final_gallery.html          # 综合展厅（4 个）
 
 ---
 
+<a id="data-source"></a>
 ## 十三、数据来源与授权说明
 
 > ⚠️ 教学项目，方法论边界透明。所有模拟 / 合成数据均在各子目录 README 中标明。
@@ -794,6 +825,7 @@ meta-*/output/final_gallery.html          # 综合展厅（4 个）
 
 ---
 
+<a id="license"></a>
 ## 十四、License
 
 本项目配套《数字人文教程》使用，仅供教学与学习参考。
